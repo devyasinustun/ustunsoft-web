@@ -81,7 +81,7 @@
         },
         "device": {
           "title": "Your saves stay on your device",
-          "body": "Your game and score saves are stored on your phone and never sent to us. Peckaroo has three exceptions: if you want, your progress is backed up to your Google Play Games account; its leaderboard keeps a nickname picked from the game's own lists and your best scores; and it collects anonymous usage and crash info that you can turn off in its settings. Free versions show Google AdMob ads; the Privacy Policy has the details."
+          "body": "Your game and score saves are stored on your phone and never sent to us. Peckaroo and Wickaboo have exceptions: your progress can be backed up to your Google Play Games account, their leaderboards keep your nickname and best scores (and, in Wickaboo, your country), and they collect usage and crash info to improve the game. Free versions show Google AdMob ads; the Privacy Policy has the details."
         },
         "offline": {
           "title": "Plays offline",
@@ -178,7 +178,7 @@
         },
         "privacy": {
           "title": "Respect for privacy",
-          "body": "We don't ask for an account, and your game saves are never sent to us. We also say plainly that the apps show ads, that Peckaroo collects anonymous usage info and that its leaderboard keeps your best scores."
+          "body": "We don't ask for an account, and your game saves are never sent to us. We also say plainly that the apps show ads, that Peckaroo and Wickaboo collect usage info and that their leaderboards keep your best scores."
         },
         "feedback": {
           "title": "We read feedback",

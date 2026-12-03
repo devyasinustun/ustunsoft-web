@@ -81,7 +81,7 @@
         },
         "device": {
           "title": "Kayıtlarınız cihazınızda kalır",
-          "body": "Oyun ve skor kayıtlarınız telefonunuzda saklanır, bize gönderilmez. Peckaroo'da üç istisna var: isterseniz ilerlemeniz Google Play Games hesabınıza yedeklenir, sıralamada oyunun listelerinden seçilen bir takma ad ve en iyi skorlarınız tutulur, ayarlardan kapatabileceğiniz anonim kullanım ve çökme bilgisi toplanır. Ücretsiz sürümlerde Google AdMob reklamları gösterilir; ayrıntısı Gizlilik Politikası'nda."
+          "body": "Oyun ve skor kayıtlarınız telefonunuzda saklanır, bize gönderilmez. Peckaroo ve Wickaboo'nun istisnaları var: ilerlemeniz Google Play Games hesabınıza yedeklenebilir, sıralamalarında takma adınız ve en iyi skorlarınız (Wickaboo'da ülkeniz de) tutulur, oyunu geliştirmek için kullanım ve çökme bilgisi toplanır. Ücretsiz sürümlerde Google AdMob reklamları gösterilir; ayrıntısı Gizlilik Politikası'nda."
         },
         "offline": {
           "title": "İnternetsiz oynanır",
@@ -178,7 +178,7 @@
         },
         "privacy": {
           "title": "Gizliliğe saygı",
-          "body": "Hesap istemiyoruz, oyun kayıtlarınızı bize göndermiyoruz. Reklam olduğunu da, Peckaroo'nun anonim kullanım bilgisi topladığını ve sıralamasında en iyi skorlarınızı tuttuğunu da açıkça söylüyoruz."
+          "body": "Hesap istemiyoruz, oyun kayıtlarınızı bize göndermiyoruz. Reklam olduğunu da, Peckaroo ve Wickaboo'nun kullanım bilgisi topladığını ve sıralamalarında en iyi skorlarınızı tuttuğunu da açıkça söylüyoruz."
         },
         "feedback": {
           "title": "Geri bildirimi okuruz",

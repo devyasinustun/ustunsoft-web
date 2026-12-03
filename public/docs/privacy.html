@@ -107,12 +107,12 @@
 <main data-lang="tr" class="on">
   <h1>Gizlilik Politikası</h1>
   <p class="meta">ustunsoft tarafından geliştirilen mobil uygulamalar için geçerlidir.<br>
-  Son güncelleme: 12 Kasım 2026</p>
+  Son güncelleme: 3 Aralık 2026</p>
 
   <p>Bu politika, <strong>ustunsoft</strong> (Yasin Üstün, İstanbul, Türkiye) tarafından geliştirilen ve Google Play üzerinden dağıtılan mobil uygulamalar için geçerlidir. Hangi verilerin işlendiğini, neden işlendiğini ve bunlar üzerinde hangi haklara sahip olduğunuzu açıklar.</p>
 
   <div class="callout">
-    <p>Kısaca: uygulamalarımızda hesap açmanız gerekmez, kişisel kimlik bilgilerinizi toplamayız ve ürettiğiniz veriler cihazınızda kalır. Yalnızca Peckaroo'da: isterseniz oyun ilerlemenizin bir kopyası Google Play Games bulut yedeğinde tutulur; Play Games'e bağlıysanız oyunun sıralaması için sıralama adınız ve en iyi skorlarınız Google Firebase'de saklanır (oyundan silebilirsiniz); oyunu geliştirmek için de anonim kullanım ve çökme bilgisi toplanır (ayarlardan kapatılabilir). Reklam ve satın alma işlemleri Google tarafından yürütülür.</p>
+    <p>Kısaca: uygulamalarımızda hesap açmanız gerekmez, kişisel kimlik bilgilerinizi toplamayız ve ürettiğiniz veriler cihazınızda kalır. İki oyunumuzda istisnalar var. Peckaroo'da: isterseniz oyun ilerlemenizin bir kopyası Google Play Games bulut yedeğinde tutulur; Play Games'e bağlıysanız oyunun sıralaması için sıralama adınız ve en iyi skorlarınız Google Firebase'de saklanır (oyundan silebilirsiniz); oyunu geliştirmek için de anonim kullanım ve çökme bilgisi toplanır (ayarlardan kapatılabilir). Wickaboo'da: Play Games'e bağlıysanız oyun ilerlemeniz Google Play Games bulut kaydına yedeklenir; takma adınız, ülkeniz ve skorlarınız oyunun sıralamaları için Google Firebase'de saklanır ve diğer oyunculara görünür (oyundan silebilirsiniz); oyunu geliştirmek ve reklam kampanyalarımızı ölçmek için kullanım ve çökme bilgisi toplanır. Reklam ve satın alma işlemleri Google tarafından yürütülür.</p>
   </div>
 
   <h2>1. Veri sorumlusu ve iletişim</h2>
@@ -128,11 +128,13 @@
     <li>Tabu Mabu (<code>com.ustunsoft.tabumabu</code>)</li>
     <li>Okeyro: Okey Roguelike (<code>com.ustunsoft.okeyro</code>)</li>
     <li>Peckaroo: Kuş Macerası (<code>com.ustunsoft.peckaroo</code>)</li>
+    <li>Wickaboo: Közün Peşinde (<code>com.ustunsoft.wickaboo</code>)</li>
   </ul>
 
   <h2>3. Hesap gerekmez</h2>
   <p>Uygulamalarımızı kullanmak için kayıt olmanız, giriş yapmanız veya e-posta adresinizi vermeniz gerekmez. Adınız, telefon numaranız, adresiniz veya kimlik bilgileriniz gibi doğrudan kimlik belirleyici verileri toplamayız.</p>
   <p>Peckaroo'da isterseniz Google Play Games ile oturum açabilirsiniz. Bu bir ustunsoft hesabı değildir; oturum Google tarafından yönetilir ve yalnızca bulut yedeği ile oyunun sıralaması için kullanılır (bkz. Bölüm 7).</p>
+  <p>Wickaboo açılışta, telefonunuzda Play Games profiliniz varsa Google Play Games'e kendiliğinden bağlanır. Bu da bir ustunsoft hesabı değildir; oturum Google tarafından yönetilir. Play Games'e bağlanılamazsa oyun Google Firebase'de anonim bir kimlik oluşturur. İki durumda da sizden ad, e-posta ya da şifre istenmez. Bu kimliklerin bulut kaydı, başarımlar ve sıralamalar için nasıl kullanıldığı Bölüm 7'de.</p>
 
   <h2>4. Uygulamalara göre veri özeti</h2>
   <div class="table-wrap">
@@ -171,6 +173,12 @@
           <td>Oyun ilerlemesi (seviyeler ve yıldızlar, tüy ve elmas bakiyesi, kuşlar, kostümler, kuluçkahane, görevler ve başarımlar), satın aldığınız ürünler, ayarlar</td>
           <td>Google AdMob, Google Play Faturalandırma, Google Play Games Hizmetleri (isteğe bağlı bulut yedeği), Google Firebase (sıralama için Authentication, Cloud Firestore ve App Check; Analytics ve Crashlytics)</td>
         </tr>
+        <tr>
+          <td>Wickaboo</td>
+          <td>Bildirimler (isteğe bağlı: köydeki ve demircideki işler bitince, sandıklar açılmaya hazır olunca haber vermek için)</td>
+          <td>Oyun ilerlemesi (leveller ve yıldızlar, altın, Köz ve malzemeler, ekipman, köy ve binalar, sandıklar, görevler ve başarımlar), takma adınız, satın aldığınız ürünler, ayarlar</td>
+          <td>Google AdMob, Google Play Faturalandırma, Google Play Games Hizmetleri (oturum, bulut kaydı, başarımlar), Google Firebase (takma ad ve sıralamalar için Authentication ve Cloud Firestore; Analytics, Crashlytics ve Remote Config)</td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -183,7 +191,7 @@
   <p>Taradığınız ve ürettiğiniz kodların geçmişi yalnızca cihazınızdaki yerel veritabanında saklanır. Bu veriler bize veya başka bir sunucuya aktarılmaz. Uygulamayı kaldırdığınızda veya uygulama verilerini temizlediğinizde kalıcı olarak silinir.</p>
 
   <h2>7. Oyun verileri</h2>
-  <p>Oyunlarımızda ilerlemeniz, skorlarınız ve istatistikleriniz (örneğin Okeyro'da devam eden oyun, açtığınız yancılar ve torbalar, Çarşı'da kazandığınız görünümler) yalnızca cihazınızda saklanır. Bu veriler sunucumuza gönderilmez; uygulamayı kaldırdığınızda veya uygulama verilerini temizlediğinizde silinir. Peckaroo'nun bulut yedeği ve sıralaması bunun istisnasıdır; ikisi aşağıda anlatılıyor.</p>
+  <p>Oyunlarımızda ilerlemeniz, skorlarınız ve istatistikleriniz (örneğin Okeyro'da devam eden oyun, açtığınız yancılar ve torbalar, Çarşı'da kazandığınız görünümler) yalnızca cihazınızda saklanır. Bu veriler sunucumuza gönderilmez; uygulamayı kaldırdığınızda veya uygulama verilerini temizlediğinizde silinir. Peckaroo'nun ve Wickaboo'nun bulut yedekleri ve sıralamaları bunun istisnasıdır; aşağıda anlatılıyor.</p>
 
   <h3>Peckaroo: bulut yedeği ve bildirimler</h3>
   <p>Peckaroo'da Google Play Games'e bağlıysanız, oyun ilerlemenizin bir kopyası Google hesabınızdaki Play Games <em>Kayıtlı oyunlar</em> alanında saklanır. Böylece uygulamayı yeniden kurduğunuzda veya yeni bir cihazda ilerlemeniz geri gelir. Bu kopya Google'ın sunucularında tutulur; bize gönderilmez ve bizim erişimimizde değildir. Play Games profil adınız ve resminiz yalnızca oyunun ayarlar ekranında gösterilir.</p>
@@ -196,21 +204,32 @@
   <p>Google App Check (Play Integrity), isteklerin Google Play'den indirilmiş gerçek uygulamadan geldiğini doğrulamak için kullanılır. Bu veriler reklam için kullanılmaz ve üçüncü taraflarla paylaşılmaz; Google bunları hizmet sağlayıcı olarak işler.</p>
   <p>Verileriniz sıralamadan çıkana kadar tutulur. Oyunda <em>Ayarlar → Sıralama → Sıralamadan çık ve verilerimi sil</em> ile hepsini hemen silebilirsiniz. Uygulama telefonunuzda değilse oyuncu kodunuzla <a href="mailto:ustunsoft.development@gmail.com">ustunsoft.development@gmail.com</a> adresine yazarsanız 30 gün içinde sileriz; adımlar <a href="https://ustunsoft.com/tr/apps/peckaroo/veri-silme/">Peckaroo veri silme sayfasında</a>. Oyunun ilerlemesi eskisi gibi telefonunuzda ve kendi Google hesabınızdaki Play Games bulut yedeğinde kalır.</p>
 
+  <h3>Wickaboo: bulut kaydı, başarımlar ve bildirimler</h3>
+  <p>Wickaboo'da Google Play Games'e bağlıysanız oyun ilerlemenizin bir kopyası Google hesabınızdaki Play Games <em>Kayıtlı oyunlar</em> alanında saklanır ve başarımlarınız Play Games profilinize işlenir. Bu kopya Google'ın sunucularında tutulur; bize gönderilmez ve bizim erişimimizde değildir. Bulut kaydını Peckaroo için anlatılan adımlarla, bu kez Wickaboo'nun verilerini seçerek silebilirsiniz.</p>
+  <p>Wickaboo, köydeki bir inşaat ya da demircideki bir iş bittiğinde ve sandıklar açılmaya hazır olduğunda bildirim gönderebilir; bunun için izin ister. Bildirimler cihazınızda zamanlanır, bir sunucudan gönderilmez; telefonunuz yeniden başladığında oyun bunları yeniden kurar. Bildirimleri oyunun ayarlarından veya cihaz ayarlarından kapatabilirsiniz.</p>
+
+  <h3>Wickaboo: takma ad ve sıralamalar</h3>
+  <p>Wickaboo'nun sıralamaları (Günün Leveli, Sonsuz Kule'nin haftalık ve tüm zamanlar sıralamaları ve Macera Puanı sıralaması) Google Firebase'de (Cloud Firestore, Avrupa Birliği'nde, Frankfurt) tutulur. Oyun internete bağlandığında Firebase Authentication'da, Play Games hesabınızla ya da anonim olarak, bir kimlik oluşturur ve size otomatik bir takma ad verir (örneğin “Cesur Köz 42”). Bunun için ayrı bir hesap açmazsınız. Takma adı oyunda değiştirebilirsiniz; gerçek adınızı ya da iletişim bilgilerinizi yazmamanızı öneririz.</p>
+  <p>Firebase'de yalnızca şunlar tutulur: Firebase kimliğiniz (Play Games ile bağlandıysanız Authentication'da Play Games oyuncu kimliğiniz de), takma adınız, adın otomatik verilip verilmediği ve o adın size ayrıldığını gösteren kayıt (iki oyuncu aynı adı alamaz), ülkeniz (telefonunuzdaki SIM kartın ülkesi, o yoksa cihaz dilinin ülkesi), oynadığınız kahraman, oturum türü (Play Games ya da anonim), her sıralamadaki skorunuz (Günün Leveli'nde bitirme süresi; Sonsuz Kule'de ulaşılan kat ve süresi; Macera Puanı) ve kayıt tarihleri. <strong>E-posta adresiniz, gerçek adınız, Play Games adınız ya da profil resminiz ve ülke dışında konumunuz tutulmaz.</strong> Takma adınız, ülkeniz ve skorlarınız diğer oyunculara oyunun sıralama ekranında görünür. Bir sıralama yeterli oyuncuya ulaşana kadar oyunda gösterilmeyebilir; skorlarınız bu sürede de kaydedilir.</p>
+  <p>Verileriniz sıralamadan çıkana kadar tutulur. Oyunda <em>Ayarlar → Çevrimiçi → Sıralamadan çık ve verilerimi sil</em> ile takma adınızı, sıralama kayıtlarınızı ve Firebase kimliğinizi hemen silebilirsiniz; oyunun ilerlemesi etkilenmez. Sonradan yeniden çevrimiçi olursanız yeni bir kimlik ve yeni bir takma ad alırsınız. Uygulama telefonunuzda değilse takma adınızla <a href="mailto:ustunsoft.development@gmail.com">ustunsoft.development@gmail.com</a> adresine yazarsanız 30 gün içinde sileriz. Uygunsuz takma adları değiştirebilir, hileyle elde edildiğini düşündüğümüz kayıtları silebiliriz.</p>
+
   <h2>8. Reklamlar</h2>
   <p>Uygulamalarımızın ücretsiz sürümleri Google AdMob üzerinden reklam gösterir. AdMob, reklamları sunmak, ölçmek ve dolandırıcılığı önlemek için <strong>reklam kimliği</strong> (Advertising ID), yaklaşık konum (IP adresinden türetilen ülke/bölge düzeyinde), cihaz türü, uygulama kullanım bilgileri, tanılama (performans ve hata) bilgileri ve reklamlarla etkileşimleriniz gibi verileri işleyebilir.</p>
   <p>Reklam biçimi uygulamaya göre değişir. Bazı uygulamalarda ekranın bir kenarında sabit duran küçük bir banner reklam bulunur (örneğin Okeyro'da ekranın üstünde). Ödüllü reklamlar isteğe bağlıdır ve yalnızca siz izlemeyi seçtiğinizde gösterilir. Bazı uygulamalarda doğal bir ara noktada, örneğin Okeyro'da bir oyun bittikten sonra, ara sıra geçiş reklamı gösterilir.</p>
   <p>Peckaroo'da oyun ekranının altında küçük bir banner, bazı seviye aralarında ara sıra geçiş reklamı ve isteğe bağlı ödüllü reklamlar (örneğin devam etmek, ödülü ikiye katlamak, kuluçkayı kısaltmak için) bulunur. Peckaroo'nun "Reklamsız" ürünü banner'ı ve geçiş reklamlarını kaldırır; ödüllü reklamlar seçenek olarak kalır.</p>
+  <p>Wickaboo'da harita ve köy ekranlarının altında küçük bir banner, bir leveli bitirip haritaya dönerken ara sıra geçiş reklamı ve isteğe bağlı ödüllü reklamlar (örneğin kaldığınız yerden devam etmek, altını ikiye katlamak, bir sayacı kısaltmak için) bulunur. Level oynarken reklam gösterilmez. Wickaboo'nun reklam kaldırma ürünü banner'ı ve geçiş reklamlarını kaldırır; ödüllü reklamlar seçenek olarak kalır.</p>
   <p>Bu veriler Google tarafından toplanır ve işlenir; ham veriye erişimimiz yoktur. Ayrıntılar için <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google'ın iş ortağı sitelerinde veri kullanımı</a> sayfasına bakabilirsiniz. AdMob'un gizlilik uygulamaları için <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob ve gizlilik</a> sayfası da yararlı olabilir.</p>
   <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılara ilk açılışta, reklam gösterilmeden önce bir onay ekranı gösterilir. Kişiselleştirilmiş reklamları reddedebilirsiniz; bu durumda reklamlar kişiselleştirilmeden gösterilir. Tercihinizi uygulamanın ayarlar ekranındaki gizlilik seçeneklerinden dilediğiniz zaman değiştirebilirsiniz.</p>
   <p>Cihazınızın ayarlarından reklam kimliğinizi sıfırlayabilir veya kişiselleştirmeyi kapatabilirsiniz: <em>Ayarlar → Google → Reklamlar</em>.</p>
 
   <h2>9. Uygulama içi satın alma</h2>
-  <p>Uygulama içi satın alma işlemleri (örneğin Okeyro'daki Reklamları Kaldır, Kahvehane Paketi, kozmetik setler ve Destekçi Paketi; Peckaroo'daki Reklamsız, Başlangıç Paketi ve elmas paketleri) tamamen Google Play Faturalandırma sistemi üzerinden yürütülür. Kredi kartı numaranızı, banka bilgilerinizi veya fatura adresinizi görmez, almaz ve saklamayız. Bu veriler Google tarafından işlenir ve Google Play'in gizlilik politikasına tabidir.</p>
+  <p>Uygulama içi satın alma işlemleri (örneğin Okeyro'daki Reklamları Kaldır, Kahvehane Paketi, kozmetik setler ve Destekçi Paketi; Peckaroo'daki Reklamsız, Başlangıç Paketi ve elmas paketleri; Wickaboo'daki Köz paketleri, Köz Kesesi, başlangıç ve dünya paketleri, reklam kaldırma, sandık rafı yuvası ve Ambar genişletmesi) tamamen Google Play Faturalandırma sistemi üzerinden yürütülür. Kredi kartı numaranızı, banka bilgilerinizi veya fatura adresinizi görmez, almaz ve saklamayız. Bu veriler Google tarafından işlenir ve Google Play'in gizlilik politikasına tabidir.</p>
   <p>Uygulama, satın alma durumunuzu doğrulamak için Google Play'e sorgu yapar ve sonucu cihazınızda saklar. Google Play'den gelen anonim sipariş kimlikleri dışında bir bilgi tarafımıza iletilmez.</p>
   <p>Peckaroo'da satın alma kayıtları (Google Play'in sipariş belirteçleri) oyun kaydınızda ve varsa bulut yedeğinizde tutulur. Ayrıca satın alınan ürünün adı, fiyat ve ödeme bilgisi olmadan, anonim bir analitik olayı olarak kaydedilir (bkz. Bölüm 10).</p>
+  <p>Wickaboo'da hangi ürünleri aldığınız ve tek seferlik paketlerin teslim edildiği bilgisi oyun kaydınızda ve varsa bulut kaydınızda tutulur. Google Firebase, Google Play'den yapılan satın almaları ürün adı ve tutarıyla kaydeder; ödeme bilgileriniz bu kayda girmez (bkz. Bölüm 10).</p>
 
   <h2>10. Analitik ve çökme raporları</h2>
-  <p>Peckaroo dışındaki uygulamalarımıza ayrı bir analitik aracı eklemiyoruz. Google Play, geliştiricilere uygulama kararlılığıyla ilgili toplu ve anonim raporlar (çökme ve ANR oranları gibi) sunar. Bu raporlar tekil kullanıcıları tanımlamaz.</p>
+  <p>Peckaroo ve Wickaboo dışındaki uygulamalarımıza ayrı bir analitik aracı eklemiyoruz. Google Play, geliştiricilere uygulama kararlılığıyla ilgili toplu ve anonim raporlar (çökme ve ANR oranları gibi) sunar. Bu raporlar tekil kullanıcıları tanımlamaz.</p>
   <p>Peckaroo'da oyunu geliştirmek için Google <strong>Firebase Analytics</strong> ve <strong>Firebase Crashlytics</strong> kullanılır. Gönderilenler:</p>
   <ul>
     <li>Oyun içi olaylar: hangi seviyelerin oynandığı ve nasıl bittiği, oyun içi tüy ve elmasın nasıl kazanılıp harcandığı, açılan ekranlar, satın alınan ürünün adı gibi.</li>
@@ -218,19 +237,28 @@
     <li>Çökme olduğunda: teknik çökme kaydı ve cihazın o anki durumu.</li>
   </ul>
   <p>Adınızı, e-postanızı veya Google hesabınızı bu verilere bağlamayız; analitik veriler sıralama kimliğinize de bağlı değildir. Toplamayı oyunun ayarlar ekranındaki <em>Analitiğe katkıda bulun</em> seçeneğini kapatarak durdurabilirsiniz. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de verdiğiniz reklam onayı Firebase'e de iletilir. Ayrıntılar: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase'de gizlilik ve güvenlik</a>.</p>
+  <p>Wickaboo da Google <strong>Firebase Analytics</strong> ve <strong>Firebase Crashlytics</strong> kullanır. Peckaroo'dan farkları:</p>
+  <ul>
+    <li>Gönderilen olaylar oyunla ilgilidir: eğitim, level başı ve sonu (sonuç, süre, toplanan altın gibi), seviye atlama, oyun içi altın ve Köz'ün kazanılıp harcanması, sandıklar, ekipman, köy ve görevler, sıralama ekranının açılması, izlenen ödüllü reklamlar ve satın alınan ürünler (Google Play satın almaları tutarıyla birlikte).</li>
+    <li>Teknik bilgiler: uygulama kurulumuna özgü rastgele bir kimlik, cihaz modeli, işletim sistemi ve uygulama sürümü, yaklaşık ülke ya da bölge; onay verdiyseniz ya da onay gerekmeyen bir bölgedeyseniz reklam kimliğiniz.</li>
+    <li>Bu verilerin bir kısmı reklam kampanyalarımızı ölçmek için kullanılır: oyunun ilk açılışı, eğitimin bitmesi, ilk boss'un yenilmesi gibi olaylar ve satın almalar Google Ads'e dönüşüm olarak aktarılır; Google AdMob'daki reklam gösterimleri de Firebase'de görünür.</li>
+    <li>Oyunun bazı ayarları (ekonomi ve reklam sıklığı gibi) uygulama güncellemesi gerekmeden <strong>Firebase Remote Config</strong> ile değiştirilir. Bunun için kuruluma özgü rastgele bir kimlik ile uygulama sürümü ve cihaz dili gibi teknik bilgiler kullanılır.</li>
+    <li>Wickaboo'da analitiği kapatan ayrı bir seçenek yoktur. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de onay ekranında yaptığınız seçim Firebase'e de uygulanır ve ayarlardaki gizlilik seçeneklerinden değiştirilebilir. Reklam kimliğinizi her yerde cihaz ayarlarından sıfırlayabilir ya da silebilirsiniz.</li>
+  </ul>
+  <p>Takma adınız, Play Games adınız ve satın alma belirteçleriniz Wickaboo'nun analitik olaylarına ve çökme kayıtlarına konmaz.</p>
 
   <h2>11. Verilerin saklanma süresi</h2>
-  <p>Cihazınızda tutulan veriler siz silene kadar saklanır. Uygulamayı kaldırmanız veya <em>Ayarlar → Uygulamalar → [uygulama adı] → Depolama → Verileri temizle</em> adımlarını izlemeniz bu verileri kalıcı olarak siler. Üçüncü tarafların sakladığı veriler için ilgili şirketlerin kendi saklama politikaları geçerlidir. Peckaroo'nun Play Games bulut yedeği siz silene kadar Google hesabınızda kalır; sıralama verileri sıralamadan çıkana kadar tutulur (bkz. Bölüm 7); Firebase Analytics olay verileri en fazla 14 ay, Crashlytics çökme kayıtları 90 gün saklanır.</p>
+  <p>Cihazınızda tutulan veriler siz silene kadar saklanır. Uygulamayı kaldırmanız veya <em>Ayarlar → Uygulamalar → [uygulama adı] → Depolama → Verileri temizle</em> adımlarını izlemeniz bu verileri kalıcı olarak siler. Üçüncü tarafların sakladığı veriler için ilgili şirketlerin kendi saklama politikaları geçerlidir. Peckaroo'nun ve Wickaboo'nun Play Games bulut kayıtları siz silene kadar Google hesabınızda kalır; sıralama verileri sıralamadan çıkana kadar tutulur (bkz. Bölüm 7); Firebase Analytics olay verileri en fazla 14 ay, Crashlytics çökme kayıtları 90 gün saklanır.</p>
 
   <h2>12. Çocukların gizliliği</h2>
   <p>Uygulamalarımız çocuklara yönelik olarak tasarlanmamıştır ve Google Play'deki hedef kitlesi 13 yaş ve üzeridir. Bilerek 13 yaşından küçük çocuklardan veri toplamayız. Çocuğunuzun bize veri sağladığını düşünüyorsanız yukarıdaki e-posta adresinden bize ulaşın.</p>
 
   <h2>13. Haklarınız</h2>
   <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve Genel Veri Koruma Tüzüğü (GDPR) kapsamında; verilerinize erişme, düzeltilmesini veya silinmesini isteme, işlenmesine itiraz etme ve veri taşınabilirliği haklarına sahipsiniz.</p>
-  <p>Peckaroo'nun sıralaması dışında uygulamalarımız kişisel verilerinizi bir sunucuda tutmadığından, verileriniz üzerindeki denetim doğrudan sizdedir: uygulamayı kaldırmak veya verilerini temizlemek tüm yerel veriyi siler. Peckaroo'nun sıralama verilerini Bölüm 7'de anlatıldığı gibi oyundan ya da e-postayla sildirebilirsiniz. Reklam kimliğinizle ilgili talepler için Google'a başvurmanız gerekir. Peckaroo'nun analitik verileri kuruluma özgü rastgele bir kimlikle tutulduğundan bunları kimliğinizle eşleyemeyiz; toplamayı ayarlardan durdurabilir, bulut yedeğini Bölüm 7'deki adımlarla silebilirsiniz. Yine de her türlü soru ve talebiniz için bize yazabilirsiniz.</p>
+  <p>Peckaroo'nun ve Wickaboo'nun sıralamaları dışında uygulamalarımız kişisel verilerinizi bir sunucuda tutmadığından, verileriniz üzerindeki denetim doğrudan sizdedir: uygulamayı kaldırmak veya verilerini temizlemek tüm yerel veriyi siler. İki oyunun sıralama verilerini Bölüm 7'de anlatıldığı gibi oyundan ya da e-postayla sildirebilirsiniz. Reklam kimliğinizle ilgili talepler için Google'a başvurmanız gerekir. Analitik veriler kuruluma özgü rastgele bir kimlikle tutulduğundan bunları kimliğinizle eşleyemeyiz; Peckaroo'da toplamayı ayarlardan durdurabilir, bulut kayıtlarını Bölüm 7'deki adımlarla silebilirsiniz. Analitik verilerin silinmesi dahil her türlü soru ve talebiniz için bize yazabilirsiniz.</p>
 
   <h2>14. Veri güvenliği</h2>
-  <p>Uygulama verileri Android'in uygulama sanal alanı (sandbox) içinde tutulur ve diğer uygulamalar tarafından okunamaz. Peckaroo'nun bulut yedeği, sıralama ve analitik verileri Google'a şifreli bağlantıyla (HTTPS) gönderilir; Firebase'deki kurallar her oyuncunun yalnızca kendi sıralama kaydını yazmasına izin verir. Ancak internet üzerinden veya bir cihazda hiçbir saklama yönteminin %100 güvenli olmadığını hatırlatırız.</p>
+  <p>Uygulama verileri Android'in uygulama sanal alanı (sandbox) içinde tutulur ve diğer uygulamalar tarafından okunamaz. Peckaroo'nun ve Wickaboo'nun bulut kayıtları, sıralama ve analitik verileri Google'a şifreli bağlantıyla (HTTPS) gönderilir; Firebase'deki kurallar her oyuncunun yalnızca kendi kayıtlarını yazmasına izin verir. Ancak internet üzerinden veya bir cihazda hiçbir saklama yönteminin %100 güvenli olmadığını hatırlatırız.</p>
 
   <h2>15. Bu politikadaki değişiklikler</h2>
   <p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayınlanır ve en üstteki tarih değiştirilir. Önemli değişikliklerde uygulama içinde bilgilendirme yaparız.</p>
@@ -243,12 +271,12 @@
 <main data-lang="en">
   <h1>Privacy Policy</h1>
   <p class="meta">Applies to mobile applications developed by ustunsoft.<br>
-  Last updated: 12 November 2026</p>
+  Last updated: 3 December 2026</p>
 
   <p>This policy applies to the mobile applications developed by <strong>ustunsoft</strong> (Yasin Üstün, Istanbul, Türkiye) and distributed through Google Play. It explains what data is processed, why, and what rights you have over it.</p>
 
   <div class="callout">
-    <p>In short: our apps require no account, we collect no personally identifying information, and the data you create stays on your device. Only in Peckaroo: if you wish, a copy of your game progress is kept in your Google Play Games cloud save; if you are connected to Play Games, your leaderboard name and best scores are stored in Google Firebase for the game's leaderboards (you can delete them in the game); and anonymous usage and crash information is collected to improve the game (you can turn this off in the settings). Advertising and purchases are handled by Google.</p>
+    <p>In short: our apps require no account, we collect no personally identifying information, and the data you create stays on your device. Two of our games are exceptions. In Peckaroo: if you wish, a copy of your game progress is kept in your Google Play Games cloud save; if you are connected to Play Games, your leaderboard name and best scores are stored in Google Firebase for the game's leaderboards (you can delete them in the game); and anonymous usage and crash information is collected to improve the game (you can turn this off in the settings). In Wickaboo: if you are connected to Play Games, your game progress is backed up to your Google Play Games cloud save; your nickname, country and scores are stored in Google Firebase for the game's leaderboards and are visible to other players (you can delete them in the game); and usage and crash information is collected to improve the game and to measure our ad campaigns. Advertising and purchases are handled by Google.</p>
   </div>
 
   <h2>1. Controller and contact</h2>
@@ -264,11 +292,13 @@
     <li>Tabu Mabu (<code>com.ustunsoft.tabumabu</code>)</li>
     <li>Okeyro: Okey Roguelike (<code>com.ustunsoft.okeyro</code>)</li>
     <li>Peckaroo: Bird Adventure (<code>com.ustunsoft.peckaroo</code>)</li>
+    <li>Wickaboo: Jack's Quest (<code>com.ustunsoft.wickaboo</code>)</li>
   </ul>
 
   <h2>3. No account required</h2>
   <p>You do not need to register, sign in, or provide an email address to use our apps. We do not collect directly identifying information such as your name, phone number, address, or identity documents.</p>
   <p>In Peckaroo you may sign in with Google Play Games if you wish. This is not an ustunsoft account; the sign-in is managed by Google and is used only for the cloud save and the game's leaderboards (see Section 7).</p>
+  <p>On launch, Wickaboo connects to Google Play Games automatically if you have a Play Games profile on your phone. This is not an ustunsoft account either; the sign-in is managed by Google. If Play Games is not available, the game creates an anonymous ID in Google Firebase. In neither case are you asked for a name, email address or password. Section 7 explains how these IDs are used for the cloud save, achievements and leaderboards.</p>
 
   <h2>4. Data summary by app</h2>
   <div class="table-wrap">
@@ -307,6 +337,12 @@
           <td>Game progress (levels and stars, feather and gem balance, birds, costumes, hatchery, tasks and achievements), products you own, settings</td>
           <td>Google AdMob, Google Play Billing, Google Play Games Services (optional cloud save), Google Firebase (Authentication, Cloud Firestore and App Check for the leaderboards; Analytics and Crashlytics)</td>
         </tr>
+        <tr>
+          <td>Wickaboo</td>
+          <td>Notifications (optional: to tell you when work in the village or at the blacksmith is done and when chests are ready to open)</td>
+          <td>Game progress (levels and stars, gold, embers and materials, equipment, village and buildings, chests, quests and achievements), your nickname, products you own, settings</td>
+          <td>Google AdMob, Google Play Billing, Google Play Games Services (sign-in, cloud save, achievements), Google Firebase (Authentication and Cloud Firestore for the nickname and leaderboards; Analytics, Crashlytics and Remote Config)</td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -319,7 +355,7 @@
   <p>Your scan and generation history is stored only in a local database on your device. It is never transmitted to us or any other server. Uninstalling the app or clearing its data deletes this history permanently.</p>
 
   <h2>7. Game data</h2>
-  <p>In our games, your progress, scores, and statistics (for example, in Okeyro: the run in progress, the kibitzers and bags you have unlocked, and the looks you have earned in the Bazaar) are stored only on your device. They are never sent to our servers and are deleted when you uninstall the app or clear its data. Peckaroo's cloud save and leaderboards are the exceptions; both are described below.</p>
+  <p>In our games, your progress, scores, and statistics (for example, in Okeyro: the run in progress, the kibitzers and bags you have unlocked, and the looks you have earned in the Bazaar) are stored only on your device. They are never sent to our servers and are deleted when you uninstall the app or clear its data. The cloud saves and leaderboards of Peckaroo and Wickaboo are the exceptions; they are described below.</p>
 
   <h3>Peckaroo: cloud save and notifications</h3>
   <p>In Peckaroo, if you are signed in to Google Play Games, a copy of your game progress is stored in the Play Games <em>Saved Games</em> area of your Google account, so your progress comes back when you reinstall the app or move to a new device. This copy is kept on Google's servers; it is not sent to us and we have no access to it. Your Play Games profile name and picture are only shown in the game's settings screen.</p>
@@ -332,21 +368,32 @@
   <p>Google App Check (Play Integrity) is used to verify that requests come from the genuine app installed from Google Play. This data is not used for advertising and is not shared with third parties; Google processes it as a service provider.</p>
   <p>Your data is kept until you leave the leaderboard. You can delete all of it at once in the game under <em>Settings → Leaderboard → Leave the board and delete my data</em>. If the app is no longer on your phone, write to <a href="mailto:ustunsoft.development@gmail.com">ustunsoft.development@gmail.com</a> with your player code and we will delete it within 30 days; the steps are on the <a href="https://ustunsoft.com/en/apps/peckaroo/data-deletion/">Peckaroo data deletion page</a>. Your game progress stays, as before, on your phone and in the Play Games cloud backup in your own Google account.</p>
 
+  <h3>Wickaboo: cloud save, achievements and notifications</h3>
+  <p>In Wickaboo, if you are connected to Google Play Games, a copy of your game progress is stored in the Play Games <em>Saved Games</em> area of your Google account and your achievements are recorded on your Play Games profile. This copy is kept on Google's servers; it is not sent to us and we have no access to it. You can delete the cloud save with the steps described for Peckaroo, this time choosing Wickaboo's data.</p>
+  <p>Wickaboo may send you notifications when construction in the village or a job at the blacksmith is finished and when chests are ready to open, and asks for permission to do so. The notifications are scheduled on your device, not sent from a server; the game sets them again after your phone restarts. You can turn notifications off in the game's settings or in your device settings.</p>
+
+  <h3>Wickaboo: nickname and leaderboards</h3>
+  <p>Wickaboo's leaderboards (the Daily Level, the Endless Tower's weekly and all-time boards and the Adventure Score board) are stored in Google Firebase (Cloud Firestore, in the European Union, Frankfurt). When the game goes online, it creates an ID for you in Firebase Authentication, from your Play Games account or anonymously, and gives you an automatic nickname (e.g. “Brave Ember 42”). You don't create a separate account for this. You can change the nickname in the game; we recommend not using your real name or contact details.</p>
+  <p>Firebase keeps only: your Firebase ID (and, if you connected with Play Games, your Play Games player ID in Authentication), your nickname, whether it was given automatically and the record that reserves that name for you (no two players can have the same name), your country (the country of the SIM card in your phone, or else the country of your device language), the hero you play, your sign-in type (Play Games or anonymous), your score on each board (finishing time for the Daily Level; floor reached and time for the Endless Tower; the Adventure Score) and the dates of your records. <strong>Your email address, real name, Play Games name or profile picture and any location other than your country are not kept.</strong> Your nickname, country and scores are shown to other players on the game's leaderboard screen. A leaderboard may stay hidden in the game until enough players have joined; your scores are recorded during that time as well.</p>
+  <p>Your data is kept until you leave the leaderboards. In the game, <em>Settings → Online → Leave the leaderboards and delete my data</em> deletes your nickname, your leaderboard records and your Firebase ID at once; your game progress is not affected. If you go online again later, you get a new ID and a new nickname. If the app is no longer on your phone, write to <a href="mailto:ustunsoft.development@gmail.com">ustunsoft.development@gmail.com</a> with your nickname and we will delete it within 30 days. We may change inappropriate nicknames and delete records we believe were obtained by cheating.</p>
+
   <h2>8. Advertising</h2>
   <p>The free versions of our apps display advertising through Google AdMob. To serve and measure ads and to prevent fraud, AdMob may process data such as your <strong>Advertising ID</strong>, approximate location (country or region level, derived from IP address), device type, app usage information, diagnostic (performance and error) information, and your interactions with ads.</p>
   <p>The ad format depends on the app. Some apps show a small banner ad fixed to one edge of the screen (in Okeyro, at the top). Rewarded ads are optional and shown only when you choose to watch one. Some apps show an occasional interstitial ad at a natural break, for example after a run ends in Okeyro.</p>
   <p>Peckaroo shows a small banner at the bottom of the game screen, an occasional interstitial ad between some levels, and optional rewarded ads (for example to continue, double a reward or shorten a hatch). Peckaroo's "No Ads" product removes the banner and the interstitial ads; rewarded ads stay available as an option.</p>
+  <p>Wickaboo shows a small banner at the bottom of the map and village screens, an occasional interstitial ad when you return to the map after finishing a level, and optional rewarded ads (for example to continue where you left off, double your gold or shorten a timer). No ads are shown while you play a level. Wickaboo's remove-ads product removes the banner and the interstitial ads; rewarded ads stay available as an option.</p>
   <p>This data is collected and processed by Google; we have no access to the raw data. For details, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>. For AdMob's own privacy practices, see <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob and privacy</a>.</p>
   <p>Users in the European Economic Area, the United Kingdom, and Switzerland are shown a consent screen on first launch, before any ad is shown. You may decline personalised advertising, in which case ads are served without personalisation. You can change your choice at any time from the privacy options in the app's settings screen.</p>
   <p>You can reset your Advertising ID or opt out of personalisation in your device settings: <em>Settings → Google → Ads</em>.</p>
 
   <h2>9. In-app purchases</h2>
-  <p>In-app purchases (for example, Remove Ads, the Coffeehouse Pack, the cosmetic sets and the Supporter Bundle in Okeyro; No Ads, the Starter Pack and the gem packs in Peckaroo) are handled entirely by Google Play Billing. We do not see, receive, or store your card number, bank details, or billing address. That data is processed by Google and is subject to Google Play's privacy policy.</p>
+  <p>In-app purchases (for example, Remove Ads, the Coffeehouse Pack, the cosmetic sets and the Supporter Bundle in Okeyro; No Ads, the Starter Pack and the gem packs in Peckaroo; the ember packs, the Ember Pouch, the starter and world packs, remove-ads, the extra chest rack slot and the Storehouse expansion in Wickaboo) are handled entirely by Google Play Billing. We do not see, receive, or store your card number, bank details, or billing address. That data is processed by Google and is subject to Google Play's privacy policy.</p>
   <p>The app queries Google Play to verify your purchase status and caches the result on your device. Apart from anonymous order identifiers from Google Play, no purchase information reaches us.</p>
   <p>In Peckaroo, purchase records (Google Play's purchase tokens) are kept in your game save and, if you use it, your cloud save. The name of the product bought is also recorded as an anonymous analytics event, without the price or any payment details (see Section 10).</p>
+  <p>In Wickaboo, which products you own and whether one-time packs have been delivered are kept in your game save and, if you use it, your cloud save. Google Firebase records purchases made through Google Play with the product name and amount; your payment details are not part of this record (see Section 10).</p>
 
   <h2>10. Analytics and crash reports</h2>
-  <p>We do not add a separate analytics tool to our apps other than Peckaroo. Google Play provides developers with aggregated, anonymous reports on app stability (such as crash and ANR rates). These reports do not identify individual users.</p>
+  <p>We do not add a separate analytics tool to our apps other than Peckaroo and Wickaboo. Google Play provides developers with aggregated, anonymous reports on app stability (such as crash and ANR rates). These reports do not identify individual users.</p>
   <p>To improve the game, Peckaroo uses Google <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>. What is sent:</p>
   <ul>
     <li>In-game events, such as which levels are played and how they end, how in-game feathers and gems are earned and spent, which screens are opened and the name of a product bought.</li>
@@ -354,19 +401,28 @@
     <li>When the app crashes: a technical crash report and the state of the device at that moment.</li>
   </ul>
   <p>We do not link this data to your name, email or Google account, and it is not linked to your leaderboard ID either. You can stop the collection by turning off <em>Help improve the game</em> in the game's settings screen. In the European Economic Area, the United Kingdom and Switzerland, your advertising consent is also passed to Firebase. Details: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and security in Firebase</a>.</p>
+  <p>Wickaboo also uses Google <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>. How it differs from Peckaroo:</p>
+  <ul>
+    <li>The events sent are about the game: the tutorial, level starts and ends (such as the result, time and gold collected), levelling up, how in-game gold and embers are earned and spent, chests, equipment, the village and quests, opening the leaderboards, rewarded ads watched and products bought (Google Play purchases including the amount).</li>
+    <li>Technical information: a random identifier specific to the app installation, device model, operating system and app version, approximate country or region; and your Advertising ID if you have given consent or are in a region where consent is not required.</li>
+    <li>Some of this data is used to measure our ad campaigns: events such as the first launch, finishing the tutorial and defeating the first boss, and purchases, are passed to Google Ads as conversions; ad impressions from Google AdMob also appear in Firebase.</li>
+    <li>Some game settings (such as the economy and ad frequency) are changed without an app update through <strong>Firebase Remote Config</strong>. This uses a random identifier specific to the installation and technical information such as the app version and device language.</li>
+    <li>Wickaboo has no separate setting to turn analytics off. In the European Economic Area, the United Kingdom and Switzerland, the choice you make on the consent screen also applies to Firebase and can be changed in the privacy options in the settings. Anywhere, you can reset or delete your Advertising ID in your device settings.</li>
+  </ul>
+  <p>Your nickname, Play Games name and purchase tokens are never put in Wickaboo's analytics events or crash reports.</p>
 
   <h2>11. Retention</h2>
-  <p>Data held on your device is retained until you delete it. Uninstalling the app, or going to <em>Settings → Apps → [app name] → Storage → Clear data</em>, removes it permanently. Data held by third parties is subject to their own retention policies. Peckaroo's Play Games cloud save stays in your Google account until you delete it; its leaderboard data is kept until you leave the leaderboard (see Section 7); Firebase Analytics event data is kept for at most 14 months and Crashlytics crash reports for 90 days.</p>
+  <p>Data held on your device is retained until you delete it. Uninstalling the app, or going to <em>Settings → Apps → [app name] → Storage → Clear data</em>, removes it permanently. Data held by third parties is subject to their own retention policies. The Play Games cloud saves of Peckaroo and Wickaboo stay in your Google account until you delete them; leaderboard data is kept until you leave the leaderboards (see Section 7); Firebase Analytics event data is kept for at most 14 months and Crashlytics crash reports for 90 days.</p>
 
   <h2>12. Children's privacy</h2>
   <p>Our apps are not designed for children and their target audience on Google Play is 13 and over. We do not knowingly collect data from children under 13. If you believe your child has provided us with data, please contact us at the address above.</p>
 
   <h2>13. Your rights</h2>
   <p>Under the Turkish Personal Data Protection Law No. 6698 (KVKK) and the General Data Protection Regulation (GDPR), you have the right to access your data, request its correction or deletion, object to its processing, and request data portability.</p>
-  <p>Apart from Peckaroo's leaderboards, our apps do not keep your personal data on a server, so control rests directly with you: uninstalling the app or clearing its data removes all local data. You can have Peckaroo's leaderboard data deleted in the game or by email, as described in Section 7. Requests concerning your Advertising ID must be directed to Google. Peckaroo's analytics data is kept under a random installation identifier, so we cannot match it to you; you can stop the collection in the settings and delete the cloud save as described in Section 7. You are welcome to write to us with any question or request.</p>
+  <p>Apart from the leaderboards of Peckaroo and Wickaboo, our apps do not keep your personal data on a server, so control rests directly with you: uninstalling the app or clearing its data removes all local data. You can have the leaderboard data of both games deleted in the game or by email, as described in Section 7. Requests concerning your Advertising ID must be directed to Google. Analytics data is kept under a random installation identifier, so we cannot match it to you; in Peckaroo you can stop the collection in the settings, and you can delete the cloud saves as described in Section 7. You are welcome to write to us with any question or request, including deleting analytics data.</p>
 
   <h2>14. Security</h2>
-  <p>App data is kept inside Android's application sandbox and cannot be read by other apps. Peckaroo's cloud save, leaderboard and analytics data are sent to Google over encrypted connections (HTTPS), and the rules in Firebase only let each player write their own leaderboard records. That said, no method of storage or transmission is completely secure.</p>
+  <p>App data is kept inside Android's application sandbox and cannot be read by other apps. The cloud saves, leaderboard and analytics data of Peckaroo and Wickaboo are sent to Google over encrypted connections (HTTPS), and the rules in Firebase only let each player write their own records. That said, no method of storage or transmission is completely secure.</p>
 
   <h2>15. Changes to this policy</h2>
   <p>We may update this policy from time to time. The current version is always published on this page and the date at the top is updated. For significant changes we will also notify you within the app.</p>
