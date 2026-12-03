@@ -727,5 +727,51 @@
         "en": "Peckaroo does not keep your email address, real name, Play Games name or profile picture on the leaderboard."
       }
     }
+  },
+  {
+    "slug": "wickaboo",
+    "packageName": "com.ustunsoft.wickaboo",
+    "name": {
+      "tr": "Wickaboo: Közün Peşinde",
+      "en": "Wickaboo: Jack's Quest"
+    },
+    "category": "game",
+    "status": "coming-soon",
+    "featured": false,
+    "accentColor": "#9c3b16",
+    "shortDescription": {
+      "tr": "Sıcacık bir yan kaydırmalı macera: küçük demirci çırağı Jack'le beş dünyayı aşıp köyüne ışığı geri getir.",
+      "en": "A cozy side-scrolling adventure: guide Jack, a little blacksmith's apprentice, across five worlds to bring the light back to his village."
+    },
+    "description": {
+      "tr": "Cinderwick'in Ocak'ı söndü. Kemik Lord'un goblinleri Ocak'ı beş Köz Parçasına böldü; köylüleri ve Ocak'ın bekçisi Yaşlı Wick'i alıp götürdü. Gözlerinde hâlâ kıvılcım olan tek bir Wickaboo kaldı: kahverengi pelerinli, biraz sakar demirci çırağı Jack. Elinde ustasının yarım kalmış kılıcı.\n\nKoş, zıpla, yuvarlan ve savaş: Fısıltı Ormanı, Yankı Mağarası, Ayaz Tepeleri, Zincirli Zindan ve Kemik Kalesi'nde 150 level, gizli yollar ve boss savaşları seni bekliyor. Wickaboo'ları kurtar, Köz Parçalarını eve getir ve köyünü bina bina yeniden kur.\n\nWickaboo ücretsizdir; reklam ve isteğe bağlı uygulama içi satın almalar içerir.",
+      "en": "The Hearth of Cinderwick has gone dark. The Bone Lord's goblins shattered it into five Ember Shards, carried off the villagers and took old Wick, the Hearth's keeper. Only one Wickaboo still has a spark in his eyes: Jack, a clumsy blacksmith's apprentice in a brown cloak, holding his master's unfinished sword.\n\nRun, jump, roll and fight your way through five hand-crafted worlds — Whisperwood, Echo Caverns, Frostpeak, Chainhold Dungeon and Marrow Keep — across 150 levels, secret paths and boss battles. Rescue the Wickaboos, bring the Ember Shards home and rebuild your village one building at a time.\n\nWickaboo is free to play and contains ads and optional in-app purchases."
+    },
+    "features": {
+      "tr": [
+        "5 dünyada 150 level, gizli leveller, mini bosslar ve 5 boss savaşı",
+        "Kılıç, yay ve mızrak — planlardan dövülen efsanevi dünya silahları",
+        "Ganimet ve ekipman: nadirlikler, rastgele özellikler, taşlar ve demircide yükseltme",
+        "Cinderwick'i yeniden kur: sen yokken de çalışan binalar, tüccar ve ambar",
+        "Sandık rafı, Hikâye Yolu, yan görevler, günlük görevler ve başarımlar",
+        "Final sonrası Gece Modu: bütün leveller yeni bir meydan okumaya dönüşür",
+        "Günün Leveli (herkese aynı level ve kural) ve Sonsuz Kule",
+        "Enerji sistemi yok, istediğin kadar oyna. İnternetsiz de tamamen oynanır."
+      ],
+      "en": [
+        "150 levels in 5 worlds, plus secret levels, mini bosses and 5 boss fights",
+        "Sword, bow and spear — and legendary world weapons forged from blueprints",
+        "Loot and gear: rarities, random bonuses, gems and upgrades at the blacksmith",
+        "Rebuild Cinderwick: buildings that work while you are away, a merchant, a storehouse",
+        "Chest rack, Story Path, side quests, daily tasks and achievements",
+        "After the finale: Night Mode turns every level into a new challenge",
+        "Daily Level (the same level and rule for everyone) and the Endless Tower",
+        "No energy system — play as long as you like. Fully playable offline."
+      ]
+    },
+    "screenshots": {
+      "tr": [],
+      "en": []
+    }
   }
 ]
