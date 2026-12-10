@@ -756,7 +756,7 @@
         "Sandık rafı, Hikâye Yolu, yan görevler, günlük görevler ve başarımlar",
         "Final sonrası Gece Modu: bütün leveller yeni bir meydan okumaya dönüşür",
         "Günün Leveli (herkese aynı level ve kural) ve Sonsuz Kule",
-        "Enerji sistemi yok, istediğin kadar oyna. İnternetsiz de tamamen oynanır."
+        "Enerji sistemi yok, istediğin kadar oyna. İnternet bağlantısı gerekir."
       ],
       "en": [
         "150 levels in 5 worlds, plus secret levels, mini bosses and 5 boss fights",
@@ -766,12 +766,87 @@
         "Chest rack, Story Path, side quests, daily tasks and achievements",
         "After the finale: Night Mode turns every level into a new challenge",
         "Daily Level (the same level and rule for everyone) and the Endless Tower",
-        "No energy system — play as long as you like. Fully playable offline."
+        "No energy system — play as long as you like. Requires an internet connection."
       ]
     },
     "screenshots": {
       "tr": [],
       "en": []
+    },
+    "dataDeletion": {
+      "title": {
+        "tr": "Çevrimiçi verilerini silme",
+        "en": "Deleting your online data"
+      },
+      "metaDescription": {
+        "tr": "Wickaboo'daki takma adınızı, sıralama verilerinizi ve oyun ilerlemenizi oyundan ya da e-postayla nasıl sileceğiniz; neyin silindiği, neyin kaldığı.",
+        "en": "How to delete your Wickaboo nickname, leaderboard data and game progress in the game or by email, and what is and isn't deleted."
+      },
+      "intro": {
+        "tr": "Wickaboo'da bir hesap açmazsınız. Oyun internete bağlandığında takma adınız ve sıralamalar için Google Firebase'de size bir oyuncu kimliği açar: Google Play Games'e bağlıysanız Play Games hesabınızla, değilseniz anonim olarak. Bu sayfa bu verilerin ve oyun ilerlemenizin nasıl silineceğini anlatır.",
+        "en": "You don't create an account in Wickaboo. When the game goes online, it gives you a player ID in Google Firebase for your nickname and the leaderboards: with your Play Games account if you are connected to Google Play Games, otherwise anonymously. This page explains how to delete that data and your game progress."
+      },
+      "inAppSteps": {
+        "tr": [
+          "Wickaboo'yu açın (oyun internet bağlantısı ister).",
+          "Haritada sağ üstteki dişliye dokunun: Ayarlar.",
+          "Hesap ve mağaza bölümünde kırmızı “Verilerimi sil” düğmesine dokunun.",
+          "“Sıralamadan çık ve verilerimi sil” penceresinde “Sil” düğmesine dokunun."
+        ],
+        "en": [
+          "Open Wickaboo (the game needs an internet connection).",
+          "On the map, tap the gear at the top right: Settings.",
+          "In the Account and store section, tap the red “Delete my data” button.",
+          "In the “Leave the leaderboards and delete my data” window, tap “Delete”."
+        ]
+      },
+      "inAppNote": {
+        "tr": "Silme hemen yapılır. “Verilerimi sil” düğmesi görünmüyorsa oyun sizin için bir çevrimiçi profil açmamıştır ya da profiliniz daha önce silinmiştir. İsterseniz daha sonra aynı yerden “Çevrimiçi ol” ile yeniden katılabilirsiniz; o zaman yeni bir kimlik ve yeni bir takma ad alırsınız.",
+        "en": "Your data is deleted right away. If you don't see the “Delete my data” button, the game has not created an online profile for you or it was already deleted. You can join again later from the same place with “Go online”; you then get a new ID and a new nickname."
+      },
+      "emailSubject": {
+        "tr": "Wickaboo veri silme",
+        "en": "Wickaboo data deletion"
+      },
+      "emailDetails": {
+        "tr": "E-postaya oyundaki takma adınızı yazın: Ayarlar → Hesap ve mağaza → “Takma ad” satırında görünür (örneğin “Cesur Köz 42”). Hangi sıralamalarda olduğunuzu (Günün Leveli, Sonsuz Kule, Macera Puanı) ve yaklaşık en son ne zaman oynadığınızı da yazarsanız sizi daha kolay buluruz.",
+        "en": "Include your in-game nickname: it is shown in Settings → Account and store → “Nickname” (e.g. “Brave Ember 42”). If you also tell us which leaderboards you were on (Daily Level, Endless Tower, Adventure Score) and roughly when you last played, we can find you more easily."
+      },
+      "emailDeadlineDays": 30,
+      "deleted": {
+        "tr": [
+          "Takma adınız ve o adın size ayrıldığını gösteren kayıt (silinince ad başka oyunculara açılır)",
+          "Çevrimiçi profiliniz: ülkeniz (SIM kartın ya da cihaz dilinin ülkesi), oynadığınız kahraman, oturum türü (Play Games ya da anonim) ve kayıt tarihleri",
+          "Bütün sıralamalardaki kayıtlarınız: Günün Leveli süreleriniz, Sonsuz Kule'nin haftalık ve tüm zamanlar sıralamalarındaki kat ve süreniz, Macera Puanınız ve varsa sezon sıralamalarındaki kayıtlarınız",
+          "Firebase'deki oyuncu kimliğiniz (Firebase Authentication kullanıcısı; Play Games ile bağlandıysanız Play Games oyuncu kimliğinizle bağlantısı da)"
+        ],
+        "en": [
+          "Your nickname and the record that reserves it for you (once deleted, other players can pick it)",
+          "Your online profile: your country (from the SIM card, otherwise the device language), the hero you play, the sign-in type (Play Games or anonymous) and the record dates",
+          "Your entries on every leaderboard: your Daily Level times, your floor and time on the Endless Tower's weekly and all-time boards, your Adventure Score and, if any, your entries on season boards",
+          "Your player ID in Firebase (the Firebase Authentication user; if you connected with Play Games, also its link to your Play Games player ID)"
+        ]
+      },
+      "deletedNote": {
+        "tr": "Bunlardan geriye kopya kalmaz.",
+        "en": "No copy of them is kept."
+      },
+      "kept": {
+        "tr": [
+          "Oyun ilerlemeniz (leveller, köy, eşyalar, Köz ve altın) telefonunuzda ve Play Games'e bağlıysanız kendi Google hesabınızdaki Play Games bulut kaydında kalır; çevrimiçi verilerinizi silmek oyununuzu etkilemez. İlerlemeyi silmek için Ayarlar → Hesap ve mağaza → “İlerlemeyi sıfırla”: bağlı olduğunuz Play Games hesabının bu telefondaki ve bulut kaydındaki ilerlemesi silinir (başka bir telefondaki kopya silinmez, orada da sıfırlayın). Bulut kaydını ve başarımları Google Play Games uygulamasının ayarlarından, yalnızca Wickaboo'nun verilerini seçerek de silebilirsiniz. Satın aldığınız kalıcı haklar (Reklamları kaldır, 5. sandık yuvası, Ambar genişletme) Google Play hesabınıza bağlıdır ve “Geri yükle” ile geri gelir.",
+          "Bir hediye kodu kullandıysanız o kodun altındaki kaydınız (Firebase kimliğiniz ve kullanma zamanı), bir sıralama sezonunun ödülünü aldıysanız o sezonun altındaki kaydınız (Firebase kimliğiniz, sıranız, ödül kademeniz ve zaman) silinmez: bir kodun ya da ödülün ikinci kez alınmasını önlerler. Firebase kimliğiniz silindiği için bu kayıtlar artık size bağlanamaz.",
+          "Analitik ve çökme raporları (Firebase Analytics, Crashlytics) oyuncu kimliğinize bağlı değildir; Google'ın saklama sürelerine göre kendiliğinden silinir (Analytics en fazla 14 ay, Crashlytics 90 gün). Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de onay tercihinizi Ayarlar → “Gizlilik seçenekleri”nden değiştirebilirsiniz."
+        ],
+        "en": [
+          "Your game progress (levels, village, items, Embers and gold) stays on your phone and, if you are connected to Play Games, in the Play Games cloud save in your own Google account; deleting your online data does not affect your game. To delete your progress, use Settings → Account and store → “Reset progress”: the progress of the Play Games account you are connected with is deleted on this phone and in the cloud save (a copy on another phone is not deleted; reset it there too). You can also delete the cloud save and your achievements in the Google Play Games app's settings, choosing only Wickaboo's data. Permanent purchases (Remove ads, 5th chest slot, Storehouse expansion) belong to your Google Play account and come back with “Restore”.",
+          "If you redeemed a gift code, your record under that code (your Firebase ID and the time), and if you collected the reward of a leaderboard season, your record under that season (your Firebase ID, rank, reward tier and the time), are not deleted: they stop a code or a reward from being claimed twice. Since your Firebase ID is deleted, these records can no longer be linked to you.",
+          "Analytics and crash reports (Firebase Analytics, Crashlytics) are not linked to your player ID; they are deleted automatically under Google's retention periods (up to 14 months for Analytics, 90 days for Crashlytics). In the European Economic Area, the UK and Switzerland, you can change your consent choice in Settings → “Privacy options”."
+        ]
+      },
+      "keptNote": {
+        "tr": "Wickaboo e-posta adresinizi, gerçek adınızı, Play Games adınızı ya da profil resminizi tutmaz.",
+        "en": "Wickaboo does not keep your email address, real name, Play Games name or profile picture."
+      }
     }
   }
 ]
