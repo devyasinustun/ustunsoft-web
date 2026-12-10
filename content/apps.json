@@ -844,8 +844,8 @@
         ]
       },
       "keptNote": {
-        "tr": "Wickaboo e-posta adresinizi, gerçek adınızı, Play Games adınızı ya da profil resminizi tutmaz.",
-        "en": "Wickaboo does not keep your email address, real name, Play Games name or profile picture."
+        "tr": "Wickaboo e-posta adresinizi ya da profil resminizi tutmaz. Kendiniz bir takma ad seçmediyseniz takma adınız Play Games adınızdır; yukarıdaki takma adla birlikte silinir.",
+        "en": "Wickaboo does not keep your email address or profile picture. Unless you chose a nickname yourself, your nickname is your Play Games name; it is deleted together with your nickname above."
       }
     }
   }
