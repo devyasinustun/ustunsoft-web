@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ustunsoft.okeyro",
+      "sha256_cert_fingerprints": [
+        "C4:A2:56:27:CE:5F:F2:5C:51:E1:A7:11:7C:9D:57:CF:7D:99:23:5D:B3:61:0A:C6:4E:35:38:CB:52:5B:B3:42",
+        "6A:24:F6:7F:CF:6A:5F:8B:A6:3A:59:C3:CA:95:A4:43:B0:EC:1D:EE:1A:4C:51:EF:EC:3C:9F:35:33:D4:E3:7A",
+        "5D:3C:3E:03:C4:BB:51:31:2B:C0:1C:1A:09:1B:92:3A:6E:56:B8:E3:8B:97:F8:22:E0:5D:B7:B3:AE:1F:88:31"
+      ]
+    }
+  }
+]
