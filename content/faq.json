@@ -173,8 +173,8 @@
           "en": "Does Okeyro work without internet?"
         },
         "a": {
-          "tr": "Evet. Oyun tamamen tek kişilik; bağlantı olmadan da oynanır.",
-          "en": "Yes. The game is fully single-player and plays offline."
+          "tr": "Evet. Oyun tek kişilik; bağlantı olmadan da oynanır. Sıralamaya skor gönderme ve bulut kaydı, bağlantı gelince yapılır.",
+          "en": "Yes. The game is single-player and plays offline. Leaderboard scores and the cloud save are sent once you're back online."
         }
       },
       {
@@ -183,8 +183,8 @@
           "en": "Where is my progress kept?"
         },
         "a": {
-          "tr": "Yalnızca cihazınızda. Devam eden oyun, rekorlarınız, açtığınız yancılar ve torbalar sunucumuza gönderilmez; hesap da gerekmez.",
-          "en": "Only on your device. The run in progress, your records and the kibitzers and bags you've unlocked are never sent to our servers, and no account is needed."
+          "tr": "Cihazınızda. Google Play Games'e bağlıysanız bir kopyası Google hesabınızdaki Play Games bulut kaydında da tutulur; telefon değiştirdiğinizde ilerlemeniz geri gelir. Sunucumuza bir şey gönderilmez, hesap da gerekmez.",
+          "en": "On your device. If you're connected to Google Play Games, a copy is also kept in the Play Games cloud save in your Google account, so your progress comes back on a new phone. Nothing is sent to our servers, and no account is needed."
         }
       },
       {
@@ -193,8 +193,8 @@
           "en": "What ads does the game show?"
         },
         "a": {
-          "tr": "Ekranın üstünde küçük bir banner var. Ödüllü reklam yalnızca siz isterseniz izlenir: ıstakayı yeniden dağıtmak, haklarınız bitince bir değiştirme ya da bir el daha kazanmak veya Çarşı'da haftanın setini denemek için. Tam ekran reklam oyunu bölmez; yalnızca oyun bittikten sonra çıkabilir.",
-          "en": "A small banner sits at the top of the screen. Rewarded ads play only when you ask: to redeal your rack, for one more discard or one more hand when you run out, or to try the week's set in the Bazaar. Full-screen ads never interrupt a run; one may appear only after a run ends."
+          "tr": "Ekranın üstünde küçük bir banner var. Ödüllü reklam yalnızca siz isterseniz izlenir: ıstakayı yeniden dağıtmak, haklarınız bitince bir değiştirme ya da bir el daha kazanmak veya Çarşı'da haftanın setini denemek için. Tam ekran reklam oyunu bölmez; yalnızca oyun bittikten sonra çıkabilir. Reklamları Kaldır reklamları kaldırır ve ödüllü haklar da reklamsız gelir; yalnızca lokum veren ödüllü reklamlar isteğe bağlı olarak kalır. Tiryaki Kulübü üyeliğiniz sürerken hiç reklam yoktur.",
+          "en": "A small banner sits at the top of the screen. Rewarded ads play only when you ask: to redeal your rack, for one more discard or one more hand when you run out, or to try the week's set in the Bazaar. Full-screen ads never interrupt a run; one may appear only after a run ends. Remove Ads removes the ads, and rewarded extras then come without one; only the rewarded ads that pay lokum stay, as an option. While you're a Tiryaki Club member, there are no ads at all."
         }
       },
       {
@@ -203,8 +203,8 @@
           "en": "Do purchases make the game easier?"
         },
         "a": {
-          "tr": "Hayır. Reklamları Kaldır reklamları kaldırır; ödüllü haklar da reklamsız gelir. Kahvehane Paketi kilitli yancı ve torbaları hemen açar, setler yalnızca masanın görünümünü değiştirir. Rastgele içerikli ücretli paket yoktur.",
-          "en": "No. Remove Ads removes the ads, and rewarded extras then come without one. The Coffeehouse Pack unlocks every locked kibitzer and bag at once, and the sets only change how the table looks. There are no paid packs with random contents."
+          "tr": "Hayır. Reklamları Kaldır reklamları kaldırır; ödüllü haklar da reklamsız gelir. Kahvehane Paketi kilitli yancı ve torbaları hemen açar, setler yalnızca masanın görünümünü değiştirir. Lokum ve Tiryaki Kulübü de oyunda güç vermez; sıralamalar herkes için aynıdır. Rastgele içerikli ücretli paket yoktur.",
+          "en": "No. Remove Ads removes the ads, and rewarded extras then come without one. The Coffeehouse Pack unlocks every locked kibitzer and bag at once, and the sets only change how the table looks. Lokum and the Tiryaki Club give no power in a run either; the leaderboards are the same for everyone. There are no paid packs with random contents."
         }
       },
       {
@@ -213,8 +213,18 @@
           "en": "Will my purchases carry over to a new phone?"
         },
         "a": {
-          "tr": "Evet. Satın alımlar Google hesabınıza bağlıdır; aynı hesapla giriş yaptığınız cihazlarda geri yüklenir.",
-          "en": "Yes. Purchases are tied to your Google account and are restored on any device signed in with it."
+          "tr": "Evet. Kalıcı ürünler Google hesabınıza bağlıdır; aynı hesapla giriş yaptığınız cihazda Satın alımları geri yükle ile geri gelir. Lokum paketleri ve Çay Ismarla gibi tüketilen ürünler geri yüklenmez; Play Games'e bağlıysanız lokum bakiyeniz ilerlemenizle birlikte bulut kaydından gelir. Tiryaki Kulübü aboneliğiniz de Google hesabınıza bağlıdır.",
+          "en": "Yes. Products kept for good are tied to your Google account and come back with Restore purchases on any device signed in with it. Used-up products such as lokum packs and Buy Me a Tea are not restored; if you're connected to Play Games, your lokum balance comes back with your progress from the cloud save. Your Tiryaki Club subscription is tied to your Google account too."
+        }
+      },
+      {
+        "q": {
+          "tr": "Meydan Oku nasıl çalışır?",
+          "en": "How does Challenge a Friend work?"
+        },
+        "a": {
+          "tr": "Günün Masası, Haftanın Kupası ya da Sabaha Kadar'da bir oyunu bitirince arkadaşınıza bir meydan okuma linki gönderebilirsiniz. Arkadaşınız aynı taşlarla oynayıp puanınızı geçmeye çalışır. Okeyro yüklü değilse link onu Google Play'e götürür; kurulumdan sonra ilk açılışta meydan okuma kendiliğinden gelir.",
+          "en": "When you finish a Daily Table, Weekly Cup or All Night run, you can send a friend a challenge link. They play the same tiles and try to beat your score. If they don't have Okeyro, the link takes them to Google Play, and the challenge opens by itself the first time they start the game."
         }
       }
     ]

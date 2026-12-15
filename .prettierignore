@@ -1,6 +1,9 @@
 # Dokunulmaz dosyalar: uygulamalar ve AdMob bu adreslere bağlı
 public/docs/
 public/app-ads.txt
+# Okeyro'nun App Links dosyası ve Meydan Oku sayfası: Okeyro reposundan byte byte kopya
+public/.well-known/
+public/okeyro/
 
 out/
 .next/

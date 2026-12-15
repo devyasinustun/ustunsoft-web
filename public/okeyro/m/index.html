@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Okeyro · Meydan Oku</title>
+<!--
+  Okeyro's challenge page (docs/MODES.md §10, S21), served at
+  https://ustunsoft.com/okeyro/m/?c=<code>. One file, nothing loaded from
+  anywhere else: no fonts, scripts, analytics or cookies; nothing about the
+  visitor is kept or sent. It reads the challenge code in JavaScript, with
+  the same byte layout as the game's DuelCode (lib/domain/duel/duel_code.dart),
+  and shows who sent it and their score. The name is written as text, never
+  as HTML. tool/duel_page_check.mjs checks this decoder against the same
+  vectors as the Dart test (test/fixtures/duel/vectors.json).
+-->
+<style>
+  :root {
+    --felt: #1E4D3A;
+    --felt-dark: #143528;
+    --cream: #FFF6E5;
+    --ivory: #F4ECD8;
+    --tea: #C8792B;
+    --gold: #E2B04A;
+    --muted: rgba(255, 246, 229, 0.78);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: Roboto, "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: var(--cream);
+    background: radial-gradient(circle at 50% 30%, var(--felt), var(--felt-dark) 75%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+  }
+  main { width: 100%; max-width: 420px; text-align: center; }
+  .logo { font-size: 40px; font-weight: 900; letter-spacing: 6px; margin: 0; }
+  .bar { width: 64px; height: 4px; background: var(--tea); border-radius: 2px; margin: 10px auto 28px; }
+  .card { background: rgba(0, 0, 0, 0.22); border-radius: 16px; padding: 20px 18px; }
+  .from { font-size: 20px; font-weight: 700; margin: 0 0 6px; overflow-wrap: anywhere; }
+  .score { font-size: 44px; font-weight: 900; color: var(--gold); margin: 6px 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .line { color: var(--muted); font-size: 15px; margin: 4px 0; }
+  .note { color: var(--muted); font-size: 14px; margin: 16px 0 0; line-height: 1.4; }
+  .buttons { display: flex; flex-direction: column; gap: 12px; margin-top: 22px; }
+  a.button, button {
+    display: block; width: 100%; padding: 14px 16px; border-radius: 28px;
+    font: inherit; font-size: 17px; font-weight: 800; text-decoration: none;
+    cursor: pointer; border: 2px solid var(--tea);
+  }
+  .primary { background: var(--tea); color: var(--cream); }
+  .secondary { background: transparent; color: var(--cream); }
+  .code {
+    margin-top: 18px; padding: 10px; border-radius: 10px; background: rgba(0, 0, 0, 0.25);
+    font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px;
+    color: var(--ivory); word-break: break-all; user-select: all;
+  }
+  /* !important: `a.button { display: block }` outranks a plain class. */
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <p class="logo">OKEYRO</p>
+  <div class="bar"></div>
+  <div class="card">
+    <p class="from" id="from"></p>
+    <p class="score" id="score"></p>
+    <p class="line" id="table"></p>
+    <p class="line" id="reached"></p>
+    <p class="note hidden" id="ios"></p>
+    <div class="buttons">
+      <a class="button primary" id="play" href="https://play.google.com/store/apps/details?id=com.ustunsoft.okeyro" rel="noopener"></a>
+      <a class="button primary hidden" id="appstore" href="#" rel="noopener"></a>
+      <button class="secondary" id="copy" type="button"></button>
+    </div>
+    <div class="code" id="code"></div>
+    <p class="note" id="how"></p>
+  </div>
+</main>
+<script>
+"use strict";
+
+// The App Store page of Okeyro, once there is one. Empty: an iPhone or an
+// iPad is told Okeyro is coming, and to keep the code.
+const APP_STORE_URL = "";
+
+const PLAY_URL = "https://play.google.com/store/apps/details?id=com.ustunsoft.okeyro";
+
+/* DUEL-DECODER-START */
+// The challenge code of format 1, as DuelCode writes it (MODES §10):
+// base64url bytes; the format first, a CRC-16/CCITT-FALSE of the rest last.
+const DUEL = {
+  modes: ["daily", "weeklyCup", "allNight"],
+  bags: ["classic", "red", "blue", "yellow", "black", "esnaf", "defterci", "cam", "kalabalik", "karisik", "dengeli", "usta", "tilsimci"],
+  modifiers: ["wk_double_wild", "wk_open_hand", "wk_narrow", "wk_generous",
+              "wk_runs", "wk_bosses", "wk_gold", "wk_glass"],
+  maxModifiers: 4, maxSubtotals: 8, maxNameBytes: 16, maxReached: 600,
+  maxStake: 8,
+};
+
+function duelBytes(text) {
+  if (typeof text !== "string" || !/^[A-Za-z0-9_-]+$/.test(text) || text.length % 4 === 1) {
+    return null;
+  }
+  let b64 = text.replace(/-/g, "+").replace(/_/g, "/");
+  while (b64.length % 4 !== 0) b64 += "=";
+  let raw;
+  try { raw = atob(b64); } catch (e) { return null; }
+  const bytes = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+  // Only the code as the game writes it: no stray bits in the last letter.
+  let again = "";
+  for (let i = 0; i < bytes.length; i++) again += String.fromCharCode(bytes[i]);
+  const canonical = btoa(again).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  return canonical === text ? bytes : null;
+}
+
+function duelCrc16(bytes, end) {
+  let crc = 0xFFFF;
+  for (let i = 0; i < end; i++) {
+    crc ^= bytes[i] << 8;
+    for (let bit = 0; bit < 8; bit++) {
+      crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1);
+      crc &= 0xFFFF;
+    }
+  }
+  return crc;
+}
+
+function duelClean(name) {
+  for (const ch of name) {
+    const c = ch.codePointAt(0);
+    if (c < 0x20 || (c >= 0x7F && c <= 0x9F) || (c >= 0x200E && c <= 0x200F) ||
+        (c >= 0x202A && c <= 0x202E) || (c >= 0x2066 && c <= 0x2069) || c === 0xFEFF) {
+      return false;
+    }
+  }
+  return true;
+}
+
+// The challenge in `text`: {read: "ok", code} | {read: "unreadable"} |
+// {read: "otherFormat"}. Never throws. Big numbers are BigInt.
+function duelDecode(text) {
+  const bad = { read: "unreadable" };
+  const bytes = duelBytes(typeof text === "string" ? text.trim().replace(/=/g, "") : "");
+  if (!bytes || bytes.length < 3) return bad;
+  const end = bytes.length - 2;
+  if (duelCrc16(bytes, end) !== ((bytes[end] << 8) | bytes[end + 1])) return bad;
+  if (bytes[0] !== 1) return { read: "otherFormat" };
+  let at = 1;
+  const byte = () => { if (at >= end) throw 0; return bytes[at++]; };
+  const varint = () => {
+    let value = 0n;
+    for (let i = 0; i < 9; i++) {
+      const b = byte();
+      value |= BigInt(b & 0x7F) << BigInt(7 * i);
+      if (b < 0x80) return value;
+    }
+    throw 0;
+  };
+  const small = () => { const v = varint(); if (v > 0x7FFFFFFFn) throw 0; return Number(v); };
+  try {
+    const rules = small();
+    const flags = byte();
+    const modeIndex = flags & 0x03;
+    const bag = byte();
+    const stake = byte();
+    const count = byte();
+    if (rules < 1 || (flags & 0xE0) || modeIndex >= DUEL.modes.length ||
+        bag >= DUEL.bags.length || stake < 1 || stake > DUEL.maxStake ||
+        count > DUEL.maxModifiers) throw 0;
+    const modifiers = [];
+    for (let i = 0; i < count; i++) {
+      const m = byte();
+      if (m >= DUEL.modifiers.length || modifiers.includes(DUEL.modifiers[m])) throw 0;
+      modifiers.push(DUEL.modifiers[m]);
+    }
+    const seed = ((byte() << 24) >>> 0) + (byte() << 16) + (byte() << 8) + byte();
+    const mode = DUEL.modes[modeIndex];
+    const endless = (flags & 0x04) !== 0;
+    const hasEvent = (flags & 0x10) !== 0;
+    const allNight = mode === "allNight";
+    if (endless !== allNight || hasEvent === allNight) throw 0;
+    const event = hasEvent ? small() : null;
+    const reached = small();
+    const score = varint();
+    const subtotalCount = byte();
+    if (reached < 1 || reached > DUEL.maxReached || subtotalCount > DUEL.maxSubtotals) throw 0;
+    const cap = 9223372036854775807n;
+    const subtotals = [];
+    let total = 0n;
+    for (let i = 0; i < subtotalCount; i++) {
+      total += varint();
+      if (total > cap) total = cap;
+      subtotals.push(total);
+    }
+    const nameLength = byte();
+    if (nameLength > DUEL.maxNameBytes || at + nameLength !== end) throw 0;
+    const name = new TextDecoder("utf-8", { fatal: true }).decode(bytes.subarray(at, end));
+    if (!duelClean(name)) throw 0;
+    return {
+      read: "ok",
+      code: {
+        mode, bag: DUEL.bags[bag], stake, seed, modifiers, endless, event,
+        reached, won: (flags & 0x08) !== 0, score, subtotals, name, rules,
+      },
+    };
+  } catch (e) {
+    return bad;
+  }
+}
+/* DUEL-DECODER-END */
+
+const WORDS = {
+  tr: {
+    title: "Okeyro · Meydan Oku",
+    from: (name) => name + " seni Okeyro'da meydan okumaya çağırdı",
+    friend: "Bir arkadaşın",
+    unreadable: "Bu meydan okuma okunamadı.",
+    otherFormat: "Bu meydan okuma Okeyro'nun daha yeni bir sürümünden.",
+    reached: (table, round) => "Masa " + table + " · " + round,
+    won: "Kazandı",
+    rounds: ["Isınma", "Asıl", "Patron"],
+    play: "Google Play'den indir",
+    appStore: "App Store'dan indir",
+    copy: "Kodu kopyala",
+    copied: "Kopyalandı",
+    how: "Okeyro yüklüyse bu link oyunu açar. Değilse indir: ilk açılışta, rehberden sonra meydan okuma kendiliğinden gelir. Kodu elle girmek için: Ayarlar > Meydan okuma kodu gir.",
+    ios: "Okeyro iPhone'da yakında · Kodu kopyala, çıkınca Ayarlar > Meydan okuma kodu gir'e yapıştır.",
+    modes: { daily: "Günün Masası", weeklyCup: "Haftanın Kupası", allNight: "Sabaha Kadar" },
+    bags: { classic: "Klasik Torba", red: "Kırmızı Torba", blue: "Mavi Torba", yellow: "Sarı Torba", black: "Siyah Torba", esnaf: "Esnaf Torbası", defterci: "Defterci Torbası", cam: "Cam Torba", kalabalik: "Kalabalık Torba", karisik: "Karışık Torba", dengeli: "Dengeli Torba", usta: "Usta Torbası", tilsimci: "Tılsımcı Torbası" },
+    stakes: ["Açık", "Tavşan Kanı", "Demli", "Koyu", "Tiryaki", "Acı", "Zifiri", "Katran"],
+    rules: { wk_double_wild: "Çifte Okey", wk_open_hand: "Bol Değiştirme", wk_narrow: "Dar Masa",
+             wk_generous: "Cömert Tezgâh", wk_runs: "Seri Haftası", wk_bosses: "Patronlu Hafta",
+             wk_gold: "Altın Hafta", wk_glass: "Cam Ev" },
+  },
+  en: {
+    title: "Okeyro · Challenge a Friend",
+    from: (name) => name + " challenges you to a game of Okeyro",
+    friend: "A friend of yours",
+    unreadable: "This challenge couldn't be read.",
+    otherFormat: "This challenge is from a newer version of Okeyro.",
+    reached: (table, round) => "Table " + table + " · " + round,
+    won: "Won",
+    rounds: ["Warm-up", "Main", "Boss"],
+    play: "Get it on Google Play",
+    appStore: "Download on the App Store",
+    copy: "Copy the code",
+    copied: "Copied",
+    how: "With Okeyro installed, this link opens the game. Without it, install it: on its first start, after the tutorial, the challenge comes up by itself. To type the code in: Settings > Enter a challenge code.",
+    ios: "Okeyro is coming to iPhone soon · Copy the code, and once it is out, paste it in Settings > Enter a challenge code.",
+    modes: { daily: "Daily Table", weeklyCup: "Weekly Cup", allNight: "All Night" },
+    bags: { classic: "Classic Bag", red: "Red Bag", blue: "Blue Bag", yellow: "Yellow Bag", black: "Black Bag", esnaf: "Merchant's Bag", defterci: "Ledger Bag", cam: "Glass Bag", kalabalik: "Crowded Bag", karisik: "Jumbled Bag", dengeli: "Balanced Bag", usta: "Master's Bag", tilsimci: "Charmer's Bag" },
+    stakes: ["Light", "Ruby", "Steeped", "Dark", "Connoisseur", "Bitter", "Pitch Black", "Tar"],
+    rules: { wk_double_wild: "Double Wilds", wk_open_hand: "Discard Party", wk_narrow: "Tight Table",
+             wk_generous: "Generous Shop", wk_runs: "Run Week", wk_bosses: "Boss Week",
+             wk_gold: "Golden Week", wk_glass: "Glass House" },
+  },
+};
+
+function show() {
+  const tr = (navigator.language || "").toLowerCase().startsWith("tr");
+  const lang = tr ? "tr" : "en";
+  const w = WORDS[lang];
+  document.documentElement.lang = lang;
+  document.title = w.title;
+  const el = (id) => document.getElementById(id);
+  const text = (id, value) => { el(id).textContent = value; };
+
+  const ua = navigator.userAgent || "";
+  const ios = /iPhone|iPad|iPod/.test(ua) ||
+      (/Macintosh/.test(ua) && (navigator.maxTouchPoints || 0) > 1);
+  const android = /Android/.test(ua);
+
+  const param = new URLSearchParams(location.search).get("c") || "";
+  const result = duelDecode(param);
+  const code = result.read === "ok" ? param.trim() : "";
+
+  if (result.read === "ok") {
+    const c = result.code;
+    text("from", w.from(c.name || w.friend));
+    text("score", c.score.toLocaleString(tr ? "tr-TR" : "en-US"));
+    const table = [w.modes[c.mode], w.bags[c.bag], w.stakes[c.stake - 1]]
+        .concat(c.modifiers.map((id) => w.rules[id]));
+    text("table", table.join(" · "));
+    const ante = Math.floor((c.reached - 1) / 3) + 1;
+    text("reached", w.reached(ante, c.won ? w.won : w.rounds[(c.reached - 1) % 3]));
+  } else {
+    text("from", result.read === "otherFormat" ? w.otherFormat : w.unreadable);
+    el("score").classList.add("hidden");
+  }
+
+  // Play's link carries the code as the install referrer: the game opens
+  // the challenge on its first start.
+  el("play").href = code
+      ? PLAY_URL + "&referrer=" + encodeURIComponent("duel=" + code)
+      : PLAY_URL;
+  text("play", w.play);
+  text("appstore", w.appStore);
+  text("copy", w.copy);
+  text("how", w.how);
+  if (code) {
+    text("code", code);
+  } else {
+    el("code").classList.add("hidden");
+    el("copy").classList.add("hidden");
+  }
+
+  if (ios) {
+    el("play").classList.add("hidden");
+    if (APP_STORE_URL) {
+      el("appstore").href = APP_STORE_URL;
+      el("appstore").classList.remove("hidden");
+    } else if (code) {
+      text("ios", w.ios);
+      el("ios").classList.remove("hidden");
+      el("copy").classList.replace("secondary", "primary");
+    }
+  } else if (android) {
+    // Play's button first; the code below it.
+  }
+
+  el("copy").addEventListener("click", () => {
+    const done = () => text("copy", w.copied);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(done, () => fallback(code, done));
+    } else {
+      fallback(code, done);
+    }
+  });
+}
+
+function fallback(value, done) {
+  const area = document.createElement("textarea");
+  area.value = value;
+  area.setAttribute("readonly", "");
+  area.style.position = "fixed";
+  area.style.opacity = "0";
+  document.body.appendChild(area);
+  area.select();
+  try { if (document.execCommand("copy")) done(); } catch (e) { /* nothing */ }
+  document.body.removeChild(area);
+}
+
+if (typeof document !== "undefined") show();
+</script>
+</body>
+</html>
