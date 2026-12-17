@@ -121,6 +121,31 @@ const SOURCES = {
       ],
     },
   },
+  wickaboo: {
+    icon: "pcsb/AEecphYscVMkZhHg3aOI5YSHdPp9zRwKUgRhkKjYBMjriDlqQ2r-kbUZhF_4Fw9ignddBf1TNtLeEEf8XHKJMIoKbobnAaJqpBM",
+    screenshots: {
+      tr: [
+        "pcsb/AEecphYvvPC14neDKcVwy-1pyzDUj_6T3cI78uuyGf7hASZ-k-ioTskQhqWMZ0wX994i0tqs4u3l9poBUKXxT45r0Fj1RKmyYg",
+        "pcsb/AEecphayqf6Mo5BNkdP__6-zhZKDluYOTmwxRZQMsr5TeLd73uRK3R7RIHboUsu-htqG6tGc-6whiokVnBWmUFpXJumZEmij7AQ",
+        "pcsb/AEecphZXWOf7k91dvQDwcHWrdSZPlEvCwAcfIpoLmBqJetXFlgwtkj3-F0sgf0a7c0xIaulV7GOXaSZHYPLhqe95G-4LMwaVyiEM",
+        "pcsb/AEecpha1dyxGnNmjmrQQUeQGEYuQF0Ngrvmt_W0H6YcZJ31SB6QuSYwajhSoZ7AjlM0BrKBOgckvoLflOpHoplGVGo2Oll4CiW8",
+        "pcsb/AEecphadIG2AZ7xyR5BKl2qpTCQEWfReocsMOY1hnivStUdVEBCqf88re6AsPv-aGjnhjC7YZpz_8hG0UnwxPKQ-DCrWPKpdGg",
+        "pcsb/AEecphZNEP9jkuz1nZBgOGA9wLZ2VMzDFG_lxUvpE5h-RQ-iuQyDPYQWYAgk2kLg0FCP9vy4hZ5S8MrMb-gUKtafeQ-MUys8LW4",
+        "pcsb/AEecphZZ99W2MVlDTHvwbJ2mheJEiprvdVwDmQ9nr5jMVnTKOtxY-ptzbUER6T96hTTDxFNkDREI8fJYLdsuz3WsM7PIYhNQi1es",
+        "pcsb/AEecphaIaF-v9NdCNcBRiDVGnZM2MvV7Lq3ko1lJhvYGcWQEPsvGMHpGahkifT_xY4borYQRRa3PcrzQgbaVjCXAgnJ8KeZV8XY",
+      ],
+      en: [
+        "pcsb/AEecphbFesaC56IwWm2BqE0tA9VDr1KIeyncqW3ucbvrxVxPkeNEuGTrvUnir6mQoVuhk7E9hFZC1Sqcz6ua45D5cpq9abHutw",
+        "pcsb/AEecphZTT-iSSbWGKyCxbpImPUCjNW85sUj41WeyoIBiYnJvkvcS_k7UwpkoCkaK5YTarx-53nFZamrYSP_0WVS0Ww64vKFBehg",
+        "pcsb/AEecphZG-vt_bCMujWlCbkdnqIr1AUOX0OUyVFhdEXov284nFbHSH_8a0R4910jlM_i7rCYfC0POKm5nlGWBHZmxo4IbNnbyKkVN",
+        "pcsb/AEecphaW5aTJbP8Vv4vYXbCa8vz43cNKFBYI4cOwIDJzXkrrpQpXNPiF7Xzzi_qAKBFd3GVhRd-mDQr22kn1Ro8BDxx_s8fDXgo",
+        "pcsb/AEecphaga06UjyjilXsmcPvibJepgRhfPTk9jJnWbbIiaeIby8lMGeeVqei5XtQpsSy1_Zr_Hkf7ZfvqJD2BewMf4VHYtE1fEA",
+        "pcsb/AEecphYhV9J3qHJ_lb3YBfI06QOUBpwQ6UoDQD39O4Q7mgHlkwG5frwMlISb9igLMPUnKbBw0-Wb8fS46A-t_h0UUKkD_0sdZCI",
+        "pcsb/AEecphbuVaktA7EWB2A8ePv7xDNTCcMTVcBiO12GOkGIUmz6i5RCmCT531fUJ4MxZ21hi_-OkHdCepCC33d4PS_7XLg9KmjZTXuu",
+        "pcsb/AEecphaeIB_fuQpza04ox6wk8Fr6bUdsocdVz2rjs_8HZB-s8YYK5gM2h7xGaHV5UBPXQOFlFSgnevPCiH73wfgwwjClJ-JnYQ",
+      ],
+    },
+  },
 };
 
 // En büyük kullanım 128 CSS pikseli; 2x ekranlar için 256 yeterli.
