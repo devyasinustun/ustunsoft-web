@@ -39,6 +39,8 @@ export const appSchema = z
     category: z.enum(["game", "app"]),
     status: z.enum(["published", "coming-soon"]),
     featured: z.boolean(),
+    // Ana sayfadaki öne çıkan kartında "Yeni" etiketi gösterir; yeniliği geçince kaldırılır.
+    isNew: z.boolean().optional(),
     // Aynı indirme basamağında büyük olan önce gelir; verilmezse 0.
     priority: z.number().int().optional(),
     accentColor: z.string().regex(/^#[0-9a-f]{6}$/i),

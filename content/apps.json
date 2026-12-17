@@ -737,7 +737,8 @@
     },
     "category": "game",
     "status": "published",
-    "featured": false,
+    "featured": true,
+    "isNew": true,
     "accentColor": "#b84316",
     "playUrl": "https://play.google.com/store/apps/details?id=com.ustunsoft.wickaboo",
     "shortDescription": {

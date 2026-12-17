@@ -75,7 +75,7 @@ Ana sayfadaki rakamlar (toplam indirme, yayındaki uygulama sayısı, puan) `app
 3. `stats` (`downloads`, varsa `rating`), `ageRating`, `releasedAt` (`YYYY-AA-GG`) ve `updatedAt` (`YYYY-AA`) alanlarını doldurun.
 4. İkon ve ekran görüntülerini yukarıdaki betikle indirip `icon` ve `screenshots` alanlarını doldurun; `accentColor`'u ikona göre güncelleyin.
 5. Geçici `shortDescription` ve `description` metinlerini mağazadaki metinlerle değiştirin.
-6. Ana sayfada öne çıksın istiyorsanız `featured` değerini `true` yapın (ana sayfa ilk iki öne çıkan uygulamayı gösterir).
+6. Ana sayfada öne çıksın istiyorsanız `featured` değerini `true` yapın (ana sayfa ilk üç öne çıkan uygulamayı gösterir). `isNew: true` karta "Yeni" etiketi ekler; yeniliği geçince bu alanı silin.
 7. `content/faq.json`'daki soruları gözden geçirin.
 
 `published` bir kayıtta `playUrl` yoksa build hata verir.

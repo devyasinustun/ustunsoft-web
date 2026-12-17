@@ -12,13 +12,17 @@ import type { Locale } from "@/i18n/routing";
 import { getApps, getFeaturedApps } from "@/lib/apps";
 import type { App } from "@/types/app";
 
-// Geniş kart 3, dar kart 2 ekran görüntüsü kesiti gösterir.
+// Geniş kart 3, dar kart 2 ekran görüntüsü kesiti gösterir. Üçüncü kart masaüstünde
+// tam satırı kaplar ve görseli metnin yanına alır.
 const LAYOUT = [
-  { span: "lg:col-span-7", shots: 3 },
-  { span: "lg:col-span-5", shots: 2 },
+  { span: "lg:col-span-7", shots: 3, wide: false },
+  { span: "lg:col-span-5", shots: 2, wide: false },
+  { span: "lg:col-span-12", shots: 3, wide: true },
 ];
 
-async function FeaturedCard({ app, shots }: { app: App; shots: number }) {
+type FeaturedCardProps = { app: App; shots: number; wide: boolean };
+
+async function FeaturedCard({ app, shots, wide }: FeaturedCardProps) {
   const t = await getTranslations();
   const locale = (await getLocale()) as Locale;
   const screenshots = app.screenshots[locale];
@@ -29,12 +33,12 @@ async function FeaturedCard({ app, shots }: { app: App; shots: number }) {
 
   return (
     <article
-      className="relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-card"
+      className={`relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-card ${wide ? "lg:flex-row" : ""}`}
       style={{ "--accent": app.accentColor } as React.CSSProperties}
     >
       <div
         aria-hidden="true"
-        className={`flex h-56 justify-center gap-4 overflow-hidden bg-(--accent) px-6 pt-8 sm:h-72 ${landscape ? "items-end" : ""}`}
+        className={`flex h-56 justify-center gap-4 overflow-hidden bg-(--accent) px-6 pt-8 sm:h-72 ${landscape ? "items-end" : ""} ${wide ? "lg:h-84 lg:w-7/12 lg:shrink-0" : ""}`}
       >
         {visible.map((shot) => (
           <Image
@@ -55,7 +59,10 @@ async function FeaturedCard({ app, shots }: { app: App; shots: number }) {
         <div className="flex items-center gap-4">
           <AppIcon app={app} size={64} />
           <div className="min-w-0">
-            <Tag>{t(`common.category.${app.category}`)}</Tag>
+            <div className="flex flex-wrap gap-2">
+              <Tag>{t(`common.category.${app.category}`)}</Tag>
+              {app.isNew && <Tag variant="ink">{t("home.featured.new")}</Tag>}
+            </div>
             <h3 className="mt-1.5 text-3xl">
               <Link href={`/apps/${app.slug}/`} className="after:absolute after:inset-0">
                 {app.name[locale]}
@@ -101,7 +108,7 @@ export async function FeaturedApps() {
           {featured.map((app, i) => (
             <li key={app.slug} className={LAYOUT[i].span}>
               <Reveal className="h-full" delay={i * 0.08}>
-                <FeaturedCard app={app} shots={LAYOUT[i].shots} />
+                <FeaturedCard app={app} shots={LAYOUT[i].shots} wide={LAYOUT[i].wide} />
               </Reveal>
             </li>
           ))}
