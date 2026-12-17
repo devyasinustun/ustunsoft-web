@@ -62,7 +62,8 @@
       "title": "Featured",
       "all": "All apps",
       "details": "Details",
-      "upcoming": "Up next"
+      "upcoming": "Up next",
+      "new": "New"
     },
     "stats": {
       "title": "In numbers",
