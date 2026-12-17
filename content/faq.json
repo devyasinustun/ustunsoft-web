@@ -303,5 +303,100 @@
         }
       }
     ]
+  },
+  {
+    "slug": "wickaboo",
+    "items": [
+      {
+        "q": {
+          "tr": "Wickaboo internet olmadan oynanır mı?",
+          "en": "Does Wickaboo work without internet?"
+        },
+        "a": {
+          "tr": "Hayır, oynamak için bağlantı gerekir. Sandık, bina ve günlük ödül süreleri herkes için adil kalsın diye oyun saati telefondan değil internetten doğrular.",
+          "en": "No, you need a connection to play. The game checks the time online instead of using your phone's clock, so chest, building and daily reward timers stay fair for everyone."
+        }
+      },
+      {
+        "q": {
+          "tr": "İlerlemem nerede tutuluyor?",
+          "en": "Where is my progress kept?"
+        },
+        "a": {
+          "tr": "Cihazınızda; hesap açmanız gerekmez. Google Play Games'e bağlıysanız bir kopyası Google hesabınızdaki Play Games bulut kaydında da durur, yeni telefona geçtiğinizde ilerlemeniz geri gelir. Bu kopya bize gönderilmez.",
+          "en": "On your device, with no account to create. If you're connected to Google Play Games, a copy is also kept in the Play Games cloud save in your Google account, so your progress comes back on a new phone. That copy is never sent to us."
+        }
+      },
+      {
+        "q": {
+          "tr": "Sıralamada hangi bilgilerim görünüyor? Nasıl silerim?",
+          "en": "What do the leaderboards show about me? How do I delete it?"
+        },
+        "a": {
+          "tr": "Takma adınız, ülkeniz ve skorlarınız Google Firebase'de tutulur ve diğer oyunculara görünür. Kendiniz bir ad seçmediyseniz takma adınız Play Games adınızdır; Ayarlar → Hesap ve mağaza → Takma ad bölümünden değiştirebilirsiniz. Silmek için aynı yerdeki “Verilerimi sil” düğmesine dokunun. Oyun telefonunuzda değilse takma adınızla ustunsoft.development@gmail.com adresine yazın, 30 gün içinde sileriz.",
+          "en": "Your nickname, country and scores are kept in Google Firebase and shown to other players. Unless you choose a nickname yourself, it's your Play Games name; you can change it under Settings → Account and store → Nickname. To delete the data, tap “Delete my data” in the same place. If the game is no longer on your phone, email ustunsoft.development@gmail.com with your nickname and we'll delete it within 30 days."
+        }
+      },
+      {
+        "q": {
+          "tr": "Oyunda hangi reklamlar var?",
+          "en": "What ads does the game show?"
+        },
+        "a": {
+          "tr": "Banner yok. Bir leveli bitirip haritaya dönerken ara sıra geçiş reklamı çıkar; level oynarken çıkmaz. Ödüllü reklam yalnızca siz isterseniz izlenir; örneğin kaldığınız yerden devam etmek, altını ikiye katlamak ya da bir sayacı kısaltmak için. Reklamları Kaldır geçiş reklamlarını kaldırır; ödüllü reklamlar seçenek olarak kalır.",
+          "en": "There are no banners. An interstitial ad shows up now and then when you return to the map after a level, never while you're playing one. Rewarded ads play only when you ask, for example to continue where you left off, double your gold or shorten a timer. Remove Ads removes the interstitials; rewarded ads stay available as an option."
+        }
+      },
+      {
+        "q": {
+          "tr": "Para harcamadan oynanır mı?",
+          "en": "Can I play without spending money?"
+        },
+        "a": {
+          "tr": "Evet. Enerji sistemi yok, istediğiniz kadar oynarsınız. Her level, 3 yıldızı dahil, başlangıç eşyalarıyla ve hiçbir şey satın almadan bitirilebilir; satın almalar zaman kazandırır.",
+          "en": "Yes. There's no energy system, so you can play as much as you like. Every level, including all 3 stars, can be beaten with the starting gear and without buying anything; purchases save time."
+        }
+      },
+      {
+        "q": {
+          "tr": "Sandıklardan ne çıkacağını önceden görebilir miyim?",
+          "en": "Can I see what a chest might contain?"
+        },
+        "a": {
+          "tr": "Sandıkların içeriği rastgeledir; içerikleri ve olasılıkları sandığın yanındaki “i” düğmesinde yazar. Şans garantisi de var: art arda belirli sayıda sandıktan değerli bir şey çıkmazsa bir sonrakinde garanti edilir. Mağazadaki sandıklar Köz ile alınır; Köz oynayarak kazanılır ya da satın alınır. Bazı ücretli paketlerin içinde de sandık vardır.",
+          "en": "Chest contents are random; the contents and odds are listed behind the “i” button next to each chest. There's also a luck guarantee: if a certain number of chests in a row give nothing valuable, the next one is guaranteed to. Chests in the shop cost Embers, which you earn by playing or buy. Some paid packs also include chests."
+        }
+      },
+      {
+        "q": {
+          "tr": "Satın aldıklarım yeni telefonuma geçer mi?",
+          "en": "Will my purchases carry over to a new phone?"
+        },
+        "a": {
+          "tr": "Reklamları Kaldır, 5. sandık yuvası ve Ambar genişletmesi Google Play hesabınıza bağlıdır; aynı hesapla giriş yaptığınız cihazda “Geri yükle” ile geri gelir. Köz bakiyeniz ve paketlerden çıkanlar bu şekilde geri yüklenmez, oyun kaydınızla taşınır: Google Play Games'e bağlıysanız yeni telefonda da yerinde olur.",
+          "en": "Remove Ads, the 5th chest slot and the Storehouse expansion are tied to your Google Play account and come back with “Restore” on any device signed in with it. Your Ember balance and the contents of packs aren't restored that way; they travel with your game save, so if you're connected to Google Play Games, they're there on your new phone too."
+        }
+      },
+      {
+        "q": {
+          "tr": "Oyun kullanım bilgisi topluyor mu?",
+          "en": "Does the game collect usage data?"
+        },
+        "a": {
+          "tr": "Evet. Oyunu geliştirmek ve reklam kampanyalarımızı ölçmek için Firebase ile kullanım ve çökme bilgisi toplanır. Takma adınız ve Play Games adınız bu verilere konmaz. Oyunda bunu kapatan ayrı bir ayar yoktur; Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de onay tercihinizi Ayarlar → Gizlilik seçenekleri'nden değiştirebilirsiniz. Ayrıntılar Gizlilik Politikası'nda.",
+          "en": "Yes. Usage and crash info is collected through Firebase to improve the game and to measure our ad campaigns. Your nickname and Play Games name are never part of it. The game has no separate setting to turn this off; in the European Economic Area, the UK and Switzerland you can change your consent choice under Settings → Privacy options. The Privacy Policy has the details."
+        }
+      },
+      {
+        "q": {
+          "tr": "Oyun neden bildirim izni istiyor?",
+          "en": "Why does the game ask for notification permission?"
+        },
+        "a": {
+          "tr": "Köydeki inşaat ya da demircideki iş bittiğinde ve sandıklar açılmaya hazır olduğunda haber verebilmek için. Bildirimler telefonunuzda zamanlanır, bir sunucudan gönderilmez. Oyunun ayarlarından ya da telefon ayarlarından kapatabilirsiniz.",
+          "en": "So it can tell you when construction in the village or a job at the blacksmith is done, and when chests are ready to open. Notifications are scheduled on your phone, not sent from a server, and you can turn them off in the game's settings or your phone's settings."
+        }
+      }
+    ]
   }
 ]

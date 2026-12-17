@@ -736,42 +736,135 @@
       "en": "Wickaboo: Jack's Quest"
     },
     "category": "game",
-    "status": "coming-soon",
+    "status": "published",
     "featured": false,
-    "accentColor": "#9c3b16",
+    "accentColor": "#b84316",
+    "playUrl": "https://play.google.com/store/apps/details?id=com.ustunsoft.wickaboo",
     "shortDescription": {
-      "tr": "Sıcacık bir yan kaydırmalı macera: küçük demirci çırağı Jack'le beş dünyayı aşıp köyüne ışığı geri getir.",
-      "en": "A cozy side-scrolling adventure: guide Jack, a little blacksmith's apprentice, across five worlds to bring the light back to his village."
+      "tr": "150 levelde zıpla, savaş, ganimet topla; köyünün Ocak'ını yeniden yak!",
+      "en": "Jump, fight and loot through 150 levels to relight your village's Hearth!"
     },
     "description": {
-      "tr": "Cinderwick'in Ocak'ı söndü. Kemik Lord'un goblinleri Ocak'ı beş Köz Parçasına böldü; köylüleri ve Ocak'ın bekçisi Yaşlı Wick'i alıp götürdü. Gözlerinde hâlâ kıvılcım olan tek bir Wickaboo kaldı: kahverengi pelerinli, biraz sakar demirci çırağı Jack. Elinde ustasının yarım kalmış kılıcı.\n\nKoş, zıpla, yuvarlan ve savaş: Fısıltı Ormanı, Yankı Mağarası, Ayaz Tepeleri, Zincirli Zindan ve Kemik Kalesi'nde 150 level, gizli yollar ve boss savaşları seni bekliyor. Wickaboo'ları kurtar, Köz Parçalarını eve getir ve köyünü bina bina yeniden kur.\n\nWickaboo ücretsizdir; reklam ve isteğe bağlı uygulama içi satın almalar içerir.",
-      "en": "The Hearth of Cinderwick has gone dark. The Bone Lord's goblins shattered it into five Ember Shards, carried off the villagers and took old Wick, the Hearth's keeper. Only one Wickaboo still has a spark in his eyes: Jack, a clumsy blacksmith's apprentice in a brown cloak, holding his master's unfinished sword.\n\nRun, jump, roll and fight your way through five hand-crafted worlds — Whisperwood, Echo Caverns, Frostpeak, Chainhold Dungeon and Marrow Keep — across 150 levels, secret paths and boss battles. Rescue the Wickaboos, bring the Ember Shards home and rebuild your village one building at a time.\n\nWickaboo is free to play and contains ads and optional in-app purchases."
+      "tr": "Cinderwick'in Ocak'ı söndü.\n\nAsırlardır köyün ortasında yanan ateş, bütün Wickaboo'ların gözlerindeki ışığın kaynağıydı. Bir gece Kemik Lord'un goblinleri Ocak'ı beş Köz Parçasına böldü; parçaları, köylüleri ve Ocak'ın bekçisi Yaşlı Wick'i alıp götürdü. Gözlerinde hâlâ kıvılcım kalan tek bir Wickaboo var: biraz sakar demirci çırağı Jack ve elinde ustasının yarım kalmış kılıcı.\n\nIşığı eve getir.\n\nKOŞ, ZIPLA, SAVAŞ\n• Dokunmatik ekran için yapılmış akıcı platform oynanışı: koş, zıpla, tehlikeden yuvarlanarak kaç, tırman.\n• Kılıç, yay ve mızrakla savaş; her birinin kendine has hissi var, aralarında anında geçiş yap.\n• 5 dünya, elle tasarlanmış 150 level: Fısıltı Ormanı, Yankı Mağarası, Ayaz Tepeleri, Zincirli Zindan ve Kemik Kalesi.\n• Kendi saldırıları ve evreleri olan 5 boss ve 5 mini boss.\n• Kafesteki Wickaboo'ları kurtar, gizli kıvılcımları ve gizli levelleri bul, her levelde 3 yıldıza kadar kazan.\n\nGANİMET VE EKİPMAN\n• Düşmanlar, bosslar ve sandıklar ekipman düşürür: kılıç, yay, mızrak, pelerin, yüzük, çizme ve muska.\n• Rastgele özellikli, soketli ve taşlı Sıradan, Nadir, Destansı, Efsanevi ve Benzersiz eşyalar.\n• Borin'in örsünde yükselt, yeniden döv, tamir et ve efsanevi dünya silahlarını döv.\n• Jack'in seviyesini yükselt, özellik puanlarını dağıt, yetenek ağacını büyüt.\n\nCINDERWICK'İ YENİDEN KUR\n• Kurtardığın her Wickaboo köye döner ve bir şey getirir: Demirci, Tüccar, Kümes, Fırın, İlan Panosu, Kütüphane ve Ambar.\n• Binalar sen yokken de çalışır, köyün ışıkları birer birer yanar.\n• Bulduğun bitkilerden iksir ve tonik kaynat.\n• Hikâye görevleri, köylülerin kendi görev zincirleri, günlük ve haftalık pano görevleri, başarımlar.\n\nSANDIKLAR, SENİN TEMPONDA\n• Kazandığın sandıklar rafında bekler ve zamanla açılır; istersen hızlandır, istersen sonra gel.\n• Rastgele içerikli her sandığın olasılıkları oyunda gösterilir; şans garantisi iyi ödülün gelmesini sağlar.\n\nDAHA FAZLASI\n• Gece Modu: hikâyeden sonra bütün leveller yeni ödüllerle gece versiyonuyla açılır.\n• Günün Leveli: her gün kendi kuralları olan yeni bir meydan okuma.\n• Sonsuz Kule: her hafta yeni bir kule. Ne kadar yükseğe çıkabilirsin?\n• Google Play Games: başarımlar ve bulut kaydı.\n\nADİL OYUN\n• Enerji sistemi yok. İstediğin kadar oyna.\n• Her level, 3 yıldızı dahil, başlangıç eşyalarıyla ve hiçbir şey satın almadan bitirilebilir. Satın almalar sadece zaman kazandırır.\n• Reklam asla level ortasında çıkmaz. Ödüllü reklamlar her zaman isteğe bağlıdır: sadece bir ödül seçtiğinde izlersin.\n• \"Reklamları Kaldır\" ara reklamları kalıcı olarak kaldırır. İsteğe bağlı ödüllü reklamlar kalır; onları sadece ödülü istediğinde izlersin.\n• İnternet bağlantısı gerekir: süreler ve ödüller herkes için adil kalsın diye saat sunucudan doğrulanır.\n\nDiller: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, İtalyanca ve Endonezce.\n\n\"Ateşi tutan yanar, paylaşan çoğaltır.\"",
+      "en": "The Hearth of Cinderwick has gone dark.\n\nFor centuries its fire burned in the middle of the village, and the light in every Wickaboo's eyes came from it. Then, one night, the Bone Lord's goblins smashed the Hearth into five Ember Shards and carried off the shards, the villagers and Old Wick, the keeper of the Hearth. Only one little Wickaboo still has a spark in his eyes: Jack, the slightly clumsy blacksmith's apprentice, holding his master's unfinished sword.\n\nBring the light home.\n\nRUN, JUMP AND FIGHT\n• Tight, responsive platforming made for touch screens: run, jump, roll through danger and climb.\n• Fight with a sword, a bow and a spear, each with its own feel, and switch between them on the fly.\n• 5 worlds and 150 handcrafted levels: Whisperwood, Echo Caverns, Frostpeak, Chainhold Dungeon and Marrow Keep.\n• 5 bosses and 5 mini bosses, each with their own attacks and phases.\n• Free caged Wickaboos, find hidden sparks and secret levels, and earn up to 3 stars on every level.\n\nLOOT AND GEAR\n• Enemies, bosses and chests drop gear: swords, bows, spears, cloaks, rings, boots and charms.\n• Common, Rare, Epic, Legendary and Unique items with random bonuses, sockets and gems.\n• Upgrade, reforge, repair and craft legendary world weapons at Borin's anvil.\n• Level up Jack, spend stat points and grow your skill tree.\n\nREBUILD CINDERWICK\n• Every rescued Wickaboo comes home and brings something back: a blacksmith, a merchant, a coop, a bakery, a notice board, a library and a storehouse.\n• Buildings keep working while you are away, and the village lights come back one by one.\n• Brew potions and tonics from the herbs you find.\n• Story quests, villagers' own quest chains, daily and weekly board tasks and achievements.\n\nCHESTS, YOUR WAY\n• Chests you win wait on your chest rack and open over time; speed them up if you like, or just come back later.\n• The odds of every random chest are shown in the game, and a luck guarantee makes sure good drops come.\n\nMORE TO PLAY\n• Night Mode: after the story, every level returns at night with new rewards.\n• Daily Level: a new challenge every day with its own rules.\n• Endless Tower: a new tower every week. How high can you climb?\n• Google Play Games: achievements and cloud save.\n\nFAIR PLAY\n• No energy system. Play as long as you like.\n• Every level, including all 3 stars, can be beaten with the starting gear and without buying anything. Purchases only save time.\n• Ads never interrupt a level. Rewarded ads are always optional: you only watch one when you choose a reward.\n• \"Remove Ads\" removes interstitial ads for good. Optional rewarded ads stay, because you only watch them when you want the reward.\n• Requires an internet connection: timers and rewards stay fair for everyone because the time is checked online.\n\nLanguages: English, Turkish, German, French, Spanish, Portuguese, Italian and Indonesian.\n\n\"Those who hoard fire burn. Those who share it grow it.\""
     },
     "features": {
       "tr": [
-        "5 dünyada 150 level, gizli leveller, mini bosslar ve 5 boss savaşı",
-        "Kılıç, yay ve mızrak — planlardan dövülen efsanevi dünya silahları",
-        "Ganimet ve ekipman: nadirlikler, rastgele özellikler, taşlar ve demircide yükseltme",
-        "Cinderwick'i yeniden kur: sen yokken de çalışan binalar, tüccar ve ambar",
-        "Sandık rafı, Hikâye Yolu, yan görevler, günlük görevler ve başarımlar",
-        "Final sonrası Gece Modu: bütün leveller yeni bir meydan okumaya dönüşür",
-        "Günün Leveli (herkese aynı level ve kural) ve Sonsuz Kule",
-        "Enerji sistemi yok, istediğin kadar oyna. İnternet bağlantısı gerekir."
+        "5 dünyada 150 level, gizli leveller, 5 boss ve 5 mini boss",
+        "Kılıç, yay ve mızrak; aralarında anında geçiş",
+        "Rastgele özellikli, soketli ekipman; demircide yükseltme ve efsanevi dünya silahları",
+        "Cinderwick'i yeniden kurun: binalar siz yokken de çalışır",
+        "Hikâye görevleri, günlük ve haftalık görevler, başarımlar",
+        "Gece Modu: hikâyeden sonra bütün leveller yeni ödüllerle geri gelir",
+        "Günün Leveli ve her hafta yenilenen Sonsuz Kule",
+        "Enerji sistemi yok; istediğiniz kadar oynayın",
+        "Hesap gerekmez; Google Play Games'e bağlıysanız bulut kaydı",
+        "İnternet bağlantısı gerekir",
+        "Türkçe, İngilizce ve 6 dil daha"
       ],
       "en": [
-        "150 levels in 5 worlds, plus secret levels, mini bosses and 5 boss fights",
-        "Sword, bow and spear — and legendary world weapons forged from blueprints",
-        "Loot and gear: rarities, random bonuses, gems and upgrades at the blacksmith",
-        "Rebuild Cinderwick: buildings that work while you are away, a merchant, a storehouse",
-        "Chest rack, Story Path, side quests, daily tasks and achievements",
-        "After the finale: Night Mode turns every level into a new challenge",
-        "Daily Level (the same level and rule for everyone) and the Endless Tower",
-        "No energy system — play as long as you like. Requires an internet connection."
+        "150 levels across 5 worlds, secret levels, 5 bosses and 5 mini bosses",
+        "Sword, bow and spear; switch between them on the fly",
+        "Gear with random bonuses and sockets; upgrades and legendary world weapons at the blacksmith",
+        "Rebuild Cinderwick: buildings keep working while you're away",
+        "Story quests, daily and weekly tasks, achievements",
+        "Night Mode: after the story, every level returns with new rewards",
+        "A Daily Level and an Endless Tower that changes every week",
+        "No energy system; play as much as you like",
+        "No account needed; cloud save if you're connected to Google Play Games",
+        "Requires an internet connection",
+        "English, Turkish and 6 more languages"
       ]
     },
+    "ageRating": "3+",
+    "releasedAt": "2026-12-10",
+    "updatedAt": "2026-12",
+    "icon": "/apps/wickaboo/icon.webp",
     "screenshots": {
-      "tr": [],
-      "en": []
+      "tr": [
+        {
+          "src": "/apps/wickaboo/tr/screenshot-1.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/tr/screenshot-2.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/tr/screenshot-3.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/tr/screenshot-4.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/tr/screenshot-5.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/tr/screenshot-6.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/tr/screenshot-7.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/tr/screenshot-8.webp",
+          "width": 1080,
+          "height": 608
+        }
+      ],
+      "en": [
+        {
+          "src": "/apps/wickaboo/en/screenshot-1.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/en/screenshot-2.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/en/screenshot-3.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/en/screenshot-4.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/en/screenshot-5.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/en/screenshot-6.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/en/screenshot-7.webp",
+          "width": 1080,
+          "height": 608
+        },
+        {
+          "src": "/apps/wickaboo/en/screenshot-8.webp",
+          "width": 1080,
+          "height": 608
+        }
+      ]
     },
     "dataDeletion": {
       "title": {
