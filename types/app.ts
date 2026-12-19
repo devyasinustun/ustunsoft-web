@@ -14,6 +14,15 @@ const imageSchema = z.object({
 // Mağazada tek set varsa iki dil aynı görselleri listeler.
 const localizedImages = z.object({ tr: z.array(imageSchema), en: z.array(imageSchema) });
 
+// Uygulamanın kendi hesapları; sitedeki sırası SocialLinks'te sabit.
+const socialSchema = z.object({
+  instagram: z.url().startsWith("https://www.instagram.com/").optional(),
+  tiktok: z.url().startsWith("https://www.tiktok.com/@").optional(),
+  youtube: z.url().startsWith("https://www.youtube.com/@").optional(),
+});
+// Her dil kendi hesaplarını listeler; tek hesap varsa iki dilde aynı link yazılır.
+const localizedSocial = z.object({ tr: socialSchema, en: socialSchema });
+
 // Sunucuda veri tutan uygulamaların silme sayfası (Google Play'in istediği web adresi).
 // Başlıklar ve e-posta adresi messages'tan gelir; buradakiler uygulamaya özel metinler.
 const dataDeletionSchema = z.object({
@@ -67,14 +76,7 @@ export const appSchema = z
       .optional(),
     icon: z.string().startsWith("/apps/").optional(),
     screenshots: localizedImages,
-    // Uygulamanın kendi hesapları; sitedeki sırası SocialLinks'te sabit.
-    social: z
-      .object({
-        instagram: z.url().startsWith("https://www.instagram.com/").optional(),
-        tiktok: z.url().startsWith("https://www.tiktok.com/@").optional(),
-        youtube: z.url().startsWith("https://www.youtube.com/@").optional(),
-      })
-      .optional(),
+    social: localizedSocial.optional(),
     dataDeletion: dataDeletionSchema.optional(),
   })
   .refine((app) => app.status !== "published" || app.playUrl, {
@@ -88,4 +90,4 @@ export type App = z.infer<typeof appSchema>;
 export type AppImage = z.infer<typeof imageSchema>;
 export type AppCategory = App["category"];
 export type AppStatus = App["status"];
-export type SocialPlatform = keyof NonNullable<App["social"]>;
+export type SocialPlatform = keyof z.infer<typeof socialSchema>;
