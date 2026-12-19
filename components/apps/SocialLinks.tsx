@@ -34,7 +34,7 @@ export function SocialLinks({ app, variant = "card", className = "" }: SocialLin
   const locale = useLocale() as Locale;
   const t = useTranslations("common.social");
   const links = PLATFORMS.flatMap((platform) => {
-    const href = app.social?.[platform.key];
+    const href = app.social?.[locale][platform.key];
     return href ? [{ ...platform, href }] : [];
   });
 

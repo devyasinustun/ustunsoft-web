@@ -523,9 +523,16 @@
     "accentColor": "#3a7ba7",
     "playUrl": "https://play.google.com/store/apps/details?id=com.ustunsoft.peckaroo",
     "social": {
-      "instagram": "https://www.instagram.com/peckaroo.game/",
-      "tiktok": "https://www.tiktok.com/@peckaroo.game",
-      "youtube": "https://www.youtube.com/@peckaroogame"
+      "tr": {
+        "instagram": "https://www.instagram.com/peckaroo.game/",
+        "tiktok": "https://www.tiktok.com/@peckaroo.game",
+        "youtube": "https://www.youtube.com/@peckaroogame"
+      },
+      "en": {
+        "instagram": "https://www.instagram.com/peckaroo.game/",
+        "tiktok": "https://www.tiktok.com/@peckaroo.game",
+        "youtube": "https://www.youtube.com/@peckaroogame"
+      }
     },
     "shortDescription": {
       "tr": "Martı Reis'le simidi kap, Marmara'dan Karadeniz'e şehir şehir uç!",
@@ -741,6 +748,18 @@
     "isNew": true,
     "accentColor": "#b84316",
     "playUrl": "https://play.google.com/store/apps/details?id=com.ustunsoft.wickaboo",
+    "social": {
+      "tr": {
+        "instagram": "https://www.instagram.com/wickaboogame",
+        "tiktok": "https://www.tiktok.com/@wickaboogame",
+        "youtube": "https://www.youtube.com/@wickaboogame"
+      },
+      "en": {
+        "instagram": "https://www.instagram.com/wickaboogame.global",
+        "tiktok": "https://www.tiktok.com/@wickaboogame",
+        "youtube": "https://www.youtube.com/@wickaboogame.global"
+      }
+    },
     "shortDescription": {
       "tr": "150 levelde zıpla, savaş, ganimet topla; köyünün Ocak'ını yeniden yak!",
       "en": "Jump, fight and loot through 150 levels to relight your village's Hearth!"
