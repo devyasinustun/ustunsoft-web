@@ -248,8 +248,8 @@
           "en": "What does the leaderboard show about me? How do I delete it?"
         },
         "a": {
-          "tr": "Google Play Games'e bağlıysanız oyunun listelerinden seçilen bir sıralama adı (örneğin “Hızlı Martı 482”) ve en iyi skorlarınız Google Firebase'de tutulur ve diğer oyunculara görünür. E-posta adresiniz, gerçek adınız, Play Games adınız ya da profil resminiz sıralamada yer almaz. Silmek için oyunda Ayarlar → Sıralama → “Sıralamadan çık ve verilerimi sil” düğmesine dokunun. Oyun telefonunuzda değilse oyuncu kodunuzla ustunsoft.development@gmail.com adresine yazın, 30 gün içinde sileriz.",
-          "en": "If you're signed in to Google Play Games, a leaderboard name picked from the game's own lists (e.g. “Swift Gull 482”) and your best scores are kept in Google Firebase and shown to other players. Your email address, real name, Play Games name and profile picture are never on the leaderboard. To delete it, tap Settings → Leaderboard → “Leave the board and delete my data” in the game. If the game is no longer on your phone, email ustunsoft.development@gmail.com with your player code and we'll delete it within 30 days."
+          "tr": "Google Play Games'e bağlıysanız oyunun listelerinden seçilen bir sıralama adı (örneğin “Hızlı Martı 482”), varsa adınızın çerçevesi ve rozeti ile en iyi skorlarınız Google Firebase'de tutulur ve diğer oyunculara görünür. Reis Kulübü rozetini takarsanız kulüp üyesi olduğunuz da anlaşılır. E-posta adresiniz, gerçek adınız, Play Games adınız ya da profil resminiz sıralamada yer almaz. Silmek için oyunda Ayarlar → Sıralama → “Sıralamadan çık ve verilerimi sil” düğmesine dokunun. Oyun telefonunuzda değilse oyuncu kodunuzla ustunsoft.development@gmail.com adresine yazın, 30 gün içinde sileriz.",
+          "en": "If you're signed in to Google Play Games, a leaderboard name picked from the game's own lists (e.g. “Swift Gull 482”), your name's frame and badge if you have them, and your best scores are kept in Google Firebase and shown to other players. If you wear the Reis Club badge, they can also tell that you're a club member. Your email address, real name, Play Games name and profile picture are never on the leaderboard. To delete it, tap Settings → Leaderboard → “Leave the board and delete my data” in the game. If the game is no longer on your phone, email ustunsoft.development@gmail.com with your player code and we'll delete it within 30 days."
         }
       },
       {
@@ -278,8 +278,8 @@
           "en": "Can I play without spending money?"
         },
         "a": {
-          "tr": "Evet. Enerji sistemi yok, istediğiniz kadar oynarsınız. Ana yolun her bölümü Reis'le kazanılır; satın alınan hiçbir şey sıralamada avantaj sağlamaz. Satın alınabilenler Reklamsız, Aile Bileti, Başlangıç Paketi, bölge paketleri, elmas paketleri, elmas kumbarası ve Reis Kulübü aboneliği; rastgele içerikli ücretli paket yoktur.",
-          "en": "Yes. There's no energy system, so you can play as much as you like. Every level on the main path can be won with Reis, and nothing you buy gives an advantage on the leaderboards. You can buy No Ads, the Family Pass, the Starter Pack, the region packs, the gem packs, the gem piggy bank and the Reis Club subscription; there are no paid packs with random contents."
+          "tr": "Evet. Enerji sistemi yok, istediğiniz kadar oynarsınız. Ana yolun her bölümü Reis'le kazanılır; satın alınan hiçbir şey sıralamada avantaj sağlamaz. Satın alınabilenler Aile Bileti, bölge paketleri, elmas paketleri, elmas kumbarası ve Reis Kulübü aboneliği; rastgele içerikli ücretli paket yoktur.",
+          "en": "Yes. There's no energy system, so you can play as much as you like. Every level on the main road can be won with Reis, and nothing you buy gives an advantage on the leaderboards. You can buy the Family Pass, the region packs, the gem packs, the gem piggy bank and the Reis Club subscription; there are no paid packs with random contents."
         }
       },
       {
