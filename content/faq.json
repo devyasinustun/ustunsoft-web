@@ -248,8 +248,8 @@
           "en": "What does the leaderboard show about me? How do I delete it?"
         },
         "a": {
-          "tr": "Google Play Games'e bağlıysanız oyunun listelerinden seçilen bir sıralama adı (örneğin “Hızlı Martı 482”) ve en iyi skorlarınız Google Firebase'de tutulur ve diğer oyunculara görünür. E-posta adresiniz, gerçek adınız, Play Games adınız ya da profil resminiz sıralamada yer almaz. Silmek için oyunda Ayarlar → Sıralama → “Sıralamadan çık ve verilerimi sil” düğmesine dokunun. Oyun telefonunuzda değilse oyuncu kodunuzla ustunsoft.development@gmail.com adresine yazın, 30 gün içinde sileriz.",
-          "en": "If you're signed in to Google Play Games, a leaderboard name picked from the game's own lists (e.g. “Swift Gull 482”) and your best scores are kept in Google Firebase and shown to other players. Your email address, real name, Play Games name and profile picture are never on the leaderboard. To delete it, tap Settings → Leaderboard → “Leave the board and delete my data” in the game. If the game is no longer on your phone, email ustunsoft.development@gmail.com with your player code and we'll delete it within 30 days."
+          "tr": "Google Play Games'e bağlıysanız oyunun listelerinden seçilen bir sıralama adı (örneğin “Hızlı Martı 482”), varsa adınızın çerçevesi ve rozeti ile en iyi skorlarınız Google Firebase'de tutulur ve diğer oyunculara görünür. Reis Kulübü rozetini takarsanız kulüp üyesi olduğunuz da anlaşılır. E-posta adresiniz, gerçek adınız, Play Games adınız ya da profil resminiz sıralamada yer almaz. Silmek için oyunda Ayarlar → Sıralama → “Sıralamadan çık ve verilerimi sil” düğmesine dokunun. Oyun telefonunuzda değilse oyuncu kodunuzla ustunsoft.development@gmail.com adresine yazın, 30 gün içinde sileriz.",
+          "en": "If you're signed in to Google Play Games, a leaderboard name picked from the game's own lists (e.g. “Swift Gull 482”), your name's frame and badge if you have them, and your best scores are kept in Google Firebase and shown to other players. If you wear the Reis Club badge, they can also tell that you're a club member. Your email address, real name, Play Games name and profile picture are never on the leaderboard. To delete it, tap Settings → Leaderboard → “Leave the board and delete my data” in the game. If the game is no longer on your phone, email ustunsoft.development@gmail.com with your player code and we'll delete it within 30 days."
         }
       },
       {
@@ -258,8 +258,8 @@
           "en": "What ads does the game show?"
         },
         "a": {
-          "tr": "Oyun ekranının altında küçük bir banner var, bazı seviye aralarında da ara sıra geçiş reklamı çıkar. Ödüllü reklam yalnızca siz isterseniz izlenir; örneğin devam etmek, ödülü ikiye katlamak ya da kuluçkayı kısaltmak için. Reklamsız, banner'ı ve geçiş reklamlarını kaldırır; ödüllü reklamlar seçenek olarak kalır.",
-          "en": "A small banner sits at the bottom of the game screen, and an interstitial ad shows up now and then between some levels. Rewarded ads play only when you ask, for example to continue, double a reward or shorten a hatch. No Ads removes the banner and the interstitials; rewarded ads stay available as an option."
+          "tr": "Banner yok; bazı seviye aralarında ara sıra geçiş reklamı çıkar. Ödüllü reklam yalnızca siz isterseniz izlenir; örneğin devam etmek, ödülü ikiye katlamak ya da kuluçkayı kısaltmak için. Reklamsız geçiş reklamlarını kaldırır; ödüllü reklamlar seçenek olarak kalır. Aile Bileti'yle geçiş reklamı çıkmaz, ödüller de reklam izlemeden gelir. Reis Kulübü üyeliğiniz sürerken geçiş reklamı yoktur ve her gün belirli sayıda ödül reklam izlemeden gelir.",
+          "en": "There are no banners; an interstitial ad shows up now and then between some levels. Rewarded ads play only when you ask, for example to continue, double a reward or shorten a hatch. No Ads removes the interstitials; rewarded ads stay available as an option. With the Family Pass there are no interstitials, and the rewards come without watching an ad too. While you're a Reis Club member there are no interstitials, and a set number of rewards each day come without watching an ad."
         }
       },
       {
@@ -278,8 +278,8 @@
           "en": "Can I play without spending money?"
         },
         "a": {
-          "tr": "Evet. Enerji sistemi yok, istediğiniz kadar oynarsınız. Her bölüm Reis'le kazanılır; satın alınan hiçbir şey sıralamada avantaj sağlamaz. Satın alınabilenler elmas paketleri, Başlangıç Paketi ve Reklamsız; rastgele içerikli ücretli paket yoktur.",
-          "en": "Yes. There's no energy system, so you can play as much as you like. Every level can be won with Reis, and nothing you buy gives an advantage on the leaderboards. You can buy gem packs, the Starter Pack and No Ads; there are no paid packs with random contents."
+          "tr": "Evet. Enerji sistemi yok, istediğiniz kadar oynarsınız. Ana yolun her bölümü Reis'le kazanılır; satın alınan hiçbir şey sıralamada avantaj sağlamaz. Satın alınabilenler Aile Bileti, bölge paketleri, elmas paketleri, elmas kumbarası ve Reis Kulübü aboneliği; rastgele içerikli ücretli paket yoktur.",
+          "en": "Yes. There's no energy system, so you can play as much as you like. Every level on the main road can be won with Reis, and nothing you buy gives an advantage on the leaderboards. You can buy the Family Pass, the region packs, the gem packs, the gem piggy bank and the Reis Club subscription; there are no paid packs with random contents."
         }
       },
       {
@@ -290,6 +290,16 @@
         "a": {
           "tr": "Reklamsız gibi tek seferlik ürünler Google hesabınıza bağlıdır; aynı hesapla giriş yaptığınız cihazlarda geri yüklenir. Elmas bakiyesi bu şekilde geri yüklenmez, oyun kaydınızla birlikte taşınır: Google Play Games'e bağlıysanız yeni telefonda da yerinde olur.",
           "en": "One-time products such as No Ads are tied to your Google account and are restored on any device signed in with it. Your gem balance isn't restored that way; it travels with your game save, so if you're signed in to Google Play Games, it's there on your new phone too."
+        }
+      },
+      {
+        "q": {
+          "tr": "Reis Kulübü'nü nasıl iptal ederim?",
+          "en": "How do I cancel the Reis Club?"
+        },
+        "a": {
+          "tr": "İstediğiniz an Google Play Store'da Profil → Ödemeler ve abonelikler → Abonelikler bölümünden ya da oyundaki Reis Kulübü kartında “Aboneliği yönet” ile iptal edebilirsiniz. İptal ettiğinizde üyeliğiniz, ödediğiniz dönemin sonuna kadar sürer. Doğrudan bağlantı Kullanım Koşulları'nın 8. bölümünde.",
+          "en": "Cancel any time in the Google Play Store under Profile → Payments & subscriptions → Subscriptions, or with “Manage subscription” on the Reis Club card in the game. After you cancel, your membership lasts until the end of the period you paid for. There's a direct link in section 8 of the Terms of Use."
         }
       },
       {
